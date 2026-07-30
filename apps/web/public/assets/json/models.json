@@ -1,0 +1,8 @@
+[
+  { "id": "m1", "name": "Talia Brooks", "category": "Editorial", "location": "New York, US", "avatar": "/images/about-us/about-us-2.jpg", "height": "5'10\"", "agency": "Independent" },
+  { "id": "m2", "name": "Kenji Watanabe", "category": "Commercial", "location": "Tokyo, JP", "avatar": "/images/about-us/our-mission-2.jpg", "height": "6'1\"", "agency": "Independent" },
+  { "id": "m3", "name": "Ines Fontaine", "category": "Runway", "location": "Paris, FR", "avatar": "/images/about-us/our-vision-2.jpg", "height": "5'11\"", "agency": "Independent" },
+  { "id": "m4", "name": "Diego Alvarez", "category": "Fitness", "location": "Madrid, ES", "avatar": "/images/about-us/about-us-2.jpg", "height": "6'0\"", "agency": "Independent" },
+  { "id": "m5", "name": "Priya Nair", "category": "Editorial", "location": "Mumbai, IN", "avatar": "/images/about-us/our-mission-2.jpg", "height": "5'8\"", "agency": "Independent" },
+  { "id": "m6", "name": "Owen Clarke", "category": "Runway", "location": "London, UK", "avatar": "/images/about-us/our-vision-2.jpg", "height": "6'2\"", "agency": "Independent" }
+]

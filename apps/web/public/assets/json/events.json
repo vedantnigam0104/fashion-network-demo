@@ -1,0 +1,6 @@
+[
+  { "id": "e1", "name": "Trendsapio Fashion Week — SS25", "date": "2026-09-12", "location": "New York, US", "image": "/images/events/events-banner-image.jpg", "attendees": 3200 },
+  { "id": "e2", "name": "Emerging Designers Showcase", "date": "2026-10-03", "location": "Paris, FR", "image": "/images/castings/castings-banner.png", "attendees": 1800 },
+  { "id": "e3", "name": "Sustainable Fashion Summit", "date": "2026-11-20", "location": "Copenhagen, DK", "image": "/images/events/events-banner-image.jpg", "attendees": 2100 },
+  { "id": "e4", "name": "Runway Revival — Milan", "date": "2027-01-15", "location": "Milan, IT", "image": "/images/castings/castings-banner.png", "attendees": 2600 }
+]

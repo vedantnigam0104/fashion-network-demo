@@ -1,0 +1,36 @@
+[
+  {
+    "id": "biz1",
+    "name": "Lumière Studios",
+    "tagline": "Fashion & Editorial Photography",
+    "logo": "/images/about-us/about-banner.jpg",
+    "cover": "/images/about-us/about-banner.jpg",
+    "category": "Photography",
+    "description": "A full-service photography studio specializing in editorial, e-commerce, and campaign shoots for emerging fashion brands.",
+    "location": "Los Angeles, US",
+    "email": "hello@lumierestudios.com",
+    "phone": "+1 (310) 555-0142",
+    "website": "lumierestudios.com",
+    "status": "PUBLISH",
+    "gallery": ["/images/about-us/about-banner.jpg", "/images/about-us/our-vision-2.jpg"],
+    "rating": 4.9,
+    "reviewCount": 214
+  },
+  {
+    "id": "biz2",
+    "name": "The Golden Thread",
+    "tagline": "Precision Tailoring & Alterations",
+    "logo": "/images/about-us/our-mission-2.jpg",
+    "cover": "/images/about-us/our-mission-2.jpg",
+    "category": "Alterations & Tailoring",
+    "description": "Bespoke tailoring and same-week alterations for designers and stylists preparing for shows and shoots.",
+    "location": "London, UK",
+    "email": "studio@goldenthread.co.uk",
+    "phone": "+44 20 7946 0958",
+    "website": "goldenthread.co.uk",
+    "status": "DRAFT",
+    "gallery": ["/images/about-us/our-mission-2.jpg"],
+    "rating": 4.8,
+    "reviewCount": 132
+  }
+]

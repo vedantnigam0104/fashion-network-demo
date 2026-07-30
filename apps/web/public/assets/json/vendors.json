@@ -1,0 +1,7 @@
+[
+  { "id": "v1", "name": "Lumière Studios", "category": "Photography", "location": "Los Angeles, US", "avatar": "/images/about-us/about-banner.jpg", "rating": 4.9, "reviews": 214, "priceRange": "$$$" },
+  { "id": "v2", "name": "The Golden Thread", "category": "Alterations & Tailoring", "location": "London, UK", "avatar": "/images/about-us/our-mission-2.jpg", "rating": 4.8, "reviews": 132, "priceRange": "$$" },
+  { "id": "v3", "name": "Bloom & Co.", "category": "Floral & Set Design", "location": "Amsterdam, NL", "avatar": "/images/events/events-banner-image.jpg", "rating": 5.0, "reviews": 98, "priceRange": "$$$" },
+  { "id": "v4", "name": "Glow Beauty Collective", "category": "Hair & Makeup", "location": "Toronto, CA", "avatar": "/images/about-us/our-vision-2.jpg", "rating": 4.7, "reviews": 176, "priceRange": "$$" },
+  { "id": "v5", "name": "Framewrk Studios", "category": "Videography", "location": "Berlin, DE", "avatar": "/images/castings/castings-banner.png", "rating": 4.9, "reviews": 88, "priceRange": "$$$" }
+]

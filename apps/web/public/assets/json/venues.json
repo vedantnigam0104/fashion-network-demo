@@ -1,0 +1,6 @@
+[
+  { "id": "ve1", "name": "The Glasshouse Pavilion", "location": "Brooklyn, NY", "capacity": 400, "image": "/images/events/events-banner-image.jpg", "priceFrom": 8500 },
+  { "id": "ve2", "name": "Atelier Noir", "location": "Paris, FR", "capacity": 180, "image": "/images/castings/castings-banner.png", "priceFrom": 6200 },
+  { "id": "ve3", "name": "Skyline Loft", "location": "Chicago, US", "capacity": 250, "image": "/images/events/events-banner-image.jpg", "priceFrom": 5400 },
+  { "id": "ve4", "name": "Villa Rosetta", "location": "Milan, IT", "capacity": 320, "image": "/images/castings/castings-banner.png", "priceFrom": 9100 }
+]

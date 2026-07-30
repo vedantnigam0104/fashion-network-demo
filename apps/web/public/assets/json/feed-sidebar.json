@@ -1,0 +1,19 @@
+{
+  "suggestions": [
+    { "id": "u6", "name": "Jonah Reyes", "title": "Footwear Designer", "avatar": "/images/about-us/about-us-2.jpg", "mutualConnections": 8 },
+    { "id": "u7", "name": "Kenji Watanabe", "title": "Commercial Model", "avatar": "/images/about-us/our-mission-2.jpg", "mutualConnections": 3 },
+    { "id": "u8", "name": "Camille Dubois", "title": "Boutique Owner", "avatar": "/images/about-us/our-vision-2.jpg", "mutualConnections": 12 },
+    { "id": "u9", "name": "Théo Laurent", "title": "Content Creator", "avatar": "/images/about-us/about-us-2.jpg", "mutualConnections": 5 }
+  ],
+  "trending": [
+    { "id": "t1", "tag": "SS26Collections", "posts": 1240 },
+    { "id": "t2", "tag": "SustainableFashion", "posts": 890 },
+    { "id": "t3", "tag": "CastingCalls", "posts": 640 },
+    { "id": "t4", "tag": "MilanFashionWeek", "posts": 2100 },
+    { "id": "t5", "tag": "PortfolioReview", "posts": 410 }
+  ],
+  "upcomingEvents": [
+    { "id": "e1", "name": "Trendsapio Fashion Week — SS25", "date": "Sep 12", "attendees": 3200 },
+    { "id": "e2", "name": "Emerging Designers Showcase", "date": "Oct 3", "attendees": 1800 }
+  ]
+}

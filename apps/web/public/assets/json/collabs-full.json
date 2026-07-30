@@ -1,0 +1,41 @@
+[
+  {
+    "id": "col1",
+    "title": "SS27 Sustainable Capsule Collection",
+    "author": { "id": "u4", "name": "Amara Okafor", "avatar": "/images/about-us/about-us-2.jpg" },
+    "image": "/images/events/events-banner-image.jpg",
+    "type": "Print Design",
+    "category": "Fashion Design",
+    "description": "Looking for a stylist and photographer to collaborate on a small-batch, zero-waste capsule collection shoot in Lagos.",
+    "roles": ["Stylist", "Photographer"],
+    "location": "Lagos, NG",
+    "remote": false,
+    "status": "PUBLISH"
+  },
+  {
+    "id": "col2",
+    "title": "Editorial Zine — Emerging Voices",
+    "author": { "id": "u5", "name": "Nadia Petrova", "avatar": "/images/about-us/our-mission-2.jpg" },
+    "image": "/images/about-us/our-vision-2.jpg",
+    "type": "Editorial",
+    "category": "Publishing",
+    "description": "Seeking 3-4 emerging photographers and a graphic designer for a print zine celebrating independent fashion voices.",
+    "roles": ["Photographer", "Graphic Designer"],
+    "location": "New York, US",
+    "remote": true,
+    "status": "PUBLISH"
+  },
+  {
+    "id": "col3",
+    "title": "Runway Video Series — Behind the Seams",
+    "author": { "id": "u9", "name": "Théo Laurent", "avatar": "/images/about-us/about-us-2.jpg" },
+    "image": "/images/about-us/about-banner.jpg",
+    "type": "Content",
+    "category": "Video Production",
+    "description": "A docuseries following emerging designers through fashion week. Looking for a videographer and editor.",
+    "roles": ["Videographer", "Editor"],
+    "location": "Paris, FR",
+    "remote": false,
+    "status": "PAST_COLLAB"
+  }
+]

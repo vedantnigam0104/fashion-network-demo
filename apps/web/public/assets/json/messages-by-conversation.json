@@ -1,0 +1,168 @@
+{
+  "conv1": [
+    {
+      "id": "m1",
+      "sender": "them",
+      "text": "Hi! I saw your casting call for the SS26 shoot \u2014 would love to be considered.",
+      "time": "10:02 AM"
+    },
+    {
+      "id": "m2",
+      "sender": "me",
+      "text": "Hi Elena! Your portfolio is stunning, especially the draping series.",
+      "time": "10:05 AM"
+    },
+    {
+      "id": "m3",
+      "sender": "them",
+      "text": "Thank you so much! I'd love to schedule a fitting if you're interested.",
+      "time": "10:07 AM"
+    },
+    {
+      "id": "m4",
+      "sender": "me",
+      "text": "Absolutely, let's do next week. Does Tuesday work?",
+      "time": "10:09 AM"
+    },
+    {
+      "id": "m5",
+      "sender": "them",
+      "text": "That sounds perfect \u2014 let's lock in the fitting for next week!",
+      "time": "10:11 AM"
+    },
+    {
+      "id": "m5b",
+      "sender": "me",
+      "text": "Should we also loop in the stylist for the fitting?",
+      "time": "10:12 AM"
+    },
+    {
+      "id": "m5c",
+      "sender": "them",
+      "text": "Good call, I will send her the details today.",
+      "time": "10:14 AM"
+    },
+    {
+      "id": "m5d",
+      "sender": "me",
+      "text": "Perfect, let me know the location once confirmed.",
+      "time": "10:16 AM"
+    },
+    {
+      "id": "m5e",
+      "sender": "them",
+      "text": "Will do! Also sending over a few reference shots for the mood board.",
+      "time": "10:20 AM"
+    },
+    {
+      "id": "m5f",
+      "sender": "me",
+      "text": "These are gorgeous, exactly the vibe we talked about.",
+      "time": "10:25 AM"
+    },
+    {
+      "id": "m5g",
+      "sender": "them",
+      "text": "So glad you like them! I will finalize the lookbook draft by Friday.",
+      "time": "10:30 AM"
+    },
+    {
+      "id": "m5h",
+      "sender": "me",
+      "text": "Sounds great, no rush on my end.",
+      "time": "10:32 AM"
+    },
+    {
+      "id": "m5i",
+      "sender": "them",
+      "text": "One more thing \u2014 do you want the fitting recorded for behind-the-scenes content?",
+      "time": "11:02 AM"
+    },
+    {
+      "id": "m5j",
+      "sender": "me",
+      "text": "Yes please, that would be great for the socials.",
+      "time": "11:05 AM"
+    },
+    {
+      "id": "m5k",
+      "sender": "them",
+      "text": "Perfect, I will bring a videographer along.",
+      "time": "11:07 AM"
+    }
+  ],
+  "conv2": [
+    {
+      "id": "m6",
+      "sender": "them",
+      "text": "Your gown is finished! I think you're going to love it.",
+      "time": "Yesterday"
+    },
+    {
+      "id": "m7",
+      "sender": "me",
+      "text": "I can't wait to see it, send photos when you can!",
+      "time": "Yesterday"
+    },
+    {
+      "id": "m8",
+      "sender": "them",
+      "text": "Attaching a preview shortly \u2014 the beadwork took two full weeks.",
+      "time": "9:14 AM"
+    },
+    {
+      "id": "m9",
+      "sender": "me",
+      "text": "Thank you so much, can't wait to see the final gown",
+      "time": "9:20 AM"
+    }
+  ],
+  "conv3": [
+    {
+      "id": "m10",
+      "sender": "them",
+      "text": "Are you still free for the editorial shoot this week?",
+      "time": "8:00 AM"
+    },
+    {
+      "id": "m11",
+      "sender": "me",
+      "text": "Yes! Just let me know the call time.",
+      "time": "8:05 AM"
+    },
+    {
+      "id": "m12",
+      "sender": "them",
+      "text": "The shoot is confirmed for Thursday at 9am",
+      "time": "8:10 AM"
+    }
+  ],
+  "conv4": [
+    {
+      "id": "m13",
+      "sender": "them",
+      "text": "Just posted a new street style series from Paris Fashion Week!",
+      "time": "2 days ago"
+    },
+    {
+      "id": "m14",
+      "sender": "me",
+      "text": "Loved the street style set from Paris!",
+      "time": "1 day ago"
+    }
+  ],
+  "conv5": [
+    {
+      "id": "m15",
+      "sender": "them",
+      "text": "We got a great response to the casting call.",
+      "time": "3 days ago"
+    },
+    {
+      "id": "m16",
+      "sender": "them",
+      "text": "Let's discuss the casting shortlist tomorrow",
+      "time": "2 days ago"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "account": {
+    "firstName": "Alex",
+    "lastName": "Morgan",
+    "email": "alex.morgan@example.com",
+    "city": "New York",
+    "country": "United States",
+    "zipcode": "10001"
+  },
+  "subscription": {
+    "plan": "Pro",
+    "status": "Active",
+    "renewsOn": "2027-03-14",
+    "price": "$24/mo"
+  },
+  "referrals": [
+    { "id": "r1", "name": "Sofia Marchetti", "avatar": "/images/about-us/our-vision-2.jpg", "joinedDate": "2026-11-02", "status": "Active" },
+    { "id": "r2", "name": "Jonah Reyes", "avatar": "/images/about-us/about-us-2.jpg", "joinedDate": "2026-10-18", "status": "Active" }
+  ],
+  "blockedUsers": [
+    { "id": "b1", "name": "Unknown User", "avatar": "/images/about-us/our-mission-2.jpg", "username": "spam_account_22" }
+  ]
+}

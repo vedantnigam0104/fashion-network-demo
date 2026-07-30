@@ -1,0 +1,15 @@
+{
+  "stats": [
+    { "label": "Creative Professionals", "value": 128000, "suffix": "+" },
+    { "label": "Brands & Vendors", "value": 9400, "suffix": "+" },
+    { "label": "Castings Posted Monthly", "value": 2300, "suffix": "+" },
+    { "label": "Countries Represented", "value": 64, "suffix": "" }
+  ],
+  "faqs": [
+    { "q": "Who is Trendsapio for?", "a": "Designers, models, photographers, producers, venues, vendors, and brands — anyone building a career or business in fashion and creative production." },
+    { "q": "Is it free to join?", "a": "Yes. Creating a profile, building a portfolio, and browsing castings is free. Premium membership unlocks advanced discovery, priority applications, and analytics." },
+    { "q": "How does casting work?", "a": "Businesses post casting calls with role details; talent applies directly through their profile. Producers review applicants and manage the whole process in one dashboard." },
+    { "q": "Can vendors and venues list their services?", "a": "Yes — vendors and venues get a dedicated business portal with portfolio, availability, pricing, and direct inquiries from event producers." },
+    { "q": "Is my portfolio public?", "a": "You control visibility per project — public, connections-only, or private drafts." }
+  ]
+}

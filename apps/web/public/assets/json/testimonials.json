@@ -1,0 +1,6 @@
+[
+  { "id": "t1", "name": "Rachel Kim", "role": "Independent Designer", "avatar": "/images/about-us/about-us-2.jpg", "quote": "Trendsapio connected me with three brands in my first month. I went from freelancing in isolation to running a full creative studio.", "rating": 5 },
+  { "id": "t2", "name": "David Okonkwo", "role": "Creative Producer", "avatar": "/images/about-us/our-mission-2.jpg", "quote": "Casting talent used to take weeks. Now I post a role and have a shortlist by the next morning.", "rating": 5 },
+  { "id": "t3", "name": "Camille Dubois", "role": "Boutique Owner", "avatar": "/images/about-us/our-vision-2.jpg", "quote": "The vendor network alone paid for itself. I found my photographer, my venue, and my stylist all in one place.", "rating": 5 },
+  { "id": "t4", "name": "Théo Laurent", "role": "Model & Content Creator", "avatar": "/images/about-us/about-us-2.jpg", "quote": "My portfolio views tripled after moving to Trendsapio. Bookings followed almost immediately.", "rating": 4 }
+]

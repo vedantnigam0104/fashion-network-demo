@@ -1,0 +1,7 @@
+[
+  { "id": "conv1", "participant": { "id": "u1", "name": "Elena Voss", "avatar": "/images/about-us/about-us-2.jpg" }, "lastMessage": "That sounds perfect — let's lock in the fitting for next week!", "lastSender": "them", "timestamp": "2m ago", "unread": 2, "online": true },
+  { "id": "conv2", "participant": { "id": "u3", "name": "Sofia Marchetti", "avatar": "/images/about-us/our-vision-2.jpg" }, "lastMessage": "You: Thank you so much, can't wait to see the final gown", "lastSender": "me", "timestamp": "1h ago", "unread": 0, "online": true },
+  { "id": "conv3", "participant": { "id": "u5", "name": "Nadia Petrova", "avatar": "/images/about-us/our-mission-2.jpg" }, "lastMessage": "The shoot is confirmed for Thursday at 9am", "lastSender": "them", "timestamp": "3h ago", "unread": 1, "online": false },
+  { "id": "conv4", "participant": { "id": "u9", "name": "Théo Laurent", "avatar": "/images/about-us/about-us-2.jpg" }, "lastMessage": "You: Loved the street style set from Paris!", "lastSender": "me", "timestamp": "1d ago", "unread": 0, "online": false },
+  { "id": "conv5", "participant": { "id": "u2", "name": "Marcus Lin", "avatar": "/images/about-us/our-mission-2.jpg" }, "lastMessage": "Let's discuss the casting shortlist tomorrow", "lastSender": "them", "timestamp": "2d ago", "unread": 0, "online": true }
+]

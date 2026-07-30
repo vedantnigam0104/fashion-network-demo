@@ -1,0 +1,38 @@
+{
+  "u1": { "id": "u1", "name": "Elena Voss", "title": "Avant-Garde Designer", "location": "Paris, FR", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-vision-2.jpg", "followers": 12400, "following": 340, "projects": 28, "about": "Avant-garde designer exploring the intersection of sustainable textiles and sculptural silhouettes. 10+ years across couture ateliers in Paris and Antwerp.", "skills": ["Couture", "Draping", "Sustainable Fashion", "Pattern Making"], "portfolio": [
+    { "id": "pr1", "image": "/images/about-us/our-vision-2.jpg", "title": "SS26 Capsule — Unraveled" },
+    { "id": "pr2", "image": "/images/about-us/about-banner.jpg", "title": "Structural Studies Vol. 2" },
+    { "id": "pr3", "image": "/images/about-us/our-mission-2.jpg", "title": "Antwerp Atelier Series" }
+  ] },
+  "u2": { "id": "u2", "name": "Marcus Lin", "title": "Streetwear Creative Director", "location": "Seoul, KR", "avatar": "/images/about-us/our-mission-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 9800, "following": 210, "projects": 19, "about": "Creative director building genderless streetwear rooted in Seoul's underground music scene. Previously led capsule collections for three global sportswear brands.", "skills": ["Streetwear", "Menswear", "Art Direction", "Brand Identity"], "portfolio": [
+    { "id": "pr4", "image": "/images/about-us/about-banner.jpg", "title": "Autumn Lookbook — Casting" },
+    { "id": "pr5", "image": "/images/about-us/our-vision-2.jpg", "title": "Seoul Underground Series" }
+  ] },
+  "u3": { "id": "u3", "name": "Sofia Marchetti", "title": "Bridal Couture Designer", "location": "Milan, IT", "avatar": "/images/about-us/our-vision-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 21000, "following": 180, "projects": 41, "about": "Bridal couture house founder. Hand-beaded gowns, made to order, from our Milan atelier — now open for private fittings.", "skills": ["Bridal", "Beading", "Luxury", "Made-to-Order"], "portfolio": [
+    { "id": "pr6", "image": "/images/castings/castings-banner.png", "title": "Milan Atelier Opening" },
+    { "id": "pr7", "image": "/images/about-us/our-vision-2.jpg", "title": "The Rosalind Gown" },
+    { "id": "pr8", "image": "/images/about-us/about-us-2.jpg", "title": "Beadwork Detail Studies" }
+  ] },
+  "u4": { "id": "u4", "name": "Amara Okafor", "title": "Textile & Print Designer", "location": "Lagos, NG", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-mission-2.jpg", "followers": 15200, "following": 260, "projects": 33, "about": "Print and textile designer working in small-batch, zero-waste production out of Lagos. Hand-dyed fabrics inspired by West African textile traditions.", "skills": ["Textile Design", "Print", "Sustainable Fashion", "Hand-Dyeing"], "portfolio": [
+    { "id": "pr9", "image": "/images/events/events-banner-image.jpg", "title": "Lagos Studio — Print Development" },
+    { "id": "pr10", "image": "/images/about-us/about-us-2.jpg", "title": "Zero-Waste Pattern Series" }
+  ] },
+  "u5": { "id": "u5", "name": "Nadia Petrova", "title": "Editorial Stylist", "location": "New York, US", "avatar": "/images/about-us/our-mission-2.jpg", "cover": "/images/about-us/about-us-2.jpg", "followers": 18300, "following": 410, "projects": 52, "about": "Editorial stylist for print and digital campaigns. Styled cover stories for six major fashion publications across three continents.", "skills": ["Editorial", "Styling", "Art Direction", "Trend Forecasting"], "portfolio": [
+    { "id": "pr11", "image": "/images/about-us/our-vision-2.jpg", "title": "Winter Issue — Full Editorial" },
+    { "id": "pr12", "image": "/images/about-us/our-mission-2.jpg", "title": "Behind the Lens — BTS Series" }
+  ] },
+  "u6": { "id": "u6", "name": "Jonah Reyes", "title": "Footwear Designer", "location": "Manila, PH", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-vision-2.jpg", "followers": 7600, "following": 150, "projects": 14, "about": "Independent footwear designer blending traditional Filipino weaving techniques with contemporary silhouettes.", "skills": ["Footwear", "Accessories", "Product Design"], "portfolio": [
+    { "id": "pr13", "image": "/images/about-us/our-vision-2.jpg", "title": "Woven Sole Collection" }
+  ] },
+  "u7": { "id": "u7", "name": "Kenji Watanabe", "title": "Commercial Model", "location": "Tokyo, JP", "avatar": "/images/about-us/our-mission-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 5400, "following": 95, "projects": 22, "about": "Commercial and fitness model based in Tokyo, represented independently. Available for international bookings.", "skills": ["Commercial", "Fitness", "Runway"], "portfolio": [
+    { "id": "pr14", "image": "/images/about-us/our-mission-2.jpg", "title": "Fitness Campaign — Tokyo" }
+  ] },
+  "u8": { "id": "u8", "name": "Camille Dubois", "title": "Boutique Owner", "location": "Amsterdam, NL", "avatar": "/images/about-us/our-vision-2.jpg", "cover": "/images/about-us/our-mission-2.jpg", "followers": 8900, "following": 320, "projects": 8, "about": "Curating independent designers for a concept boutique in Amsterdam. Always scouting new talent for capsule collaborations.", "skills": ["Retail", "Buying", "Curation"], "portfolio": [
+    { "id": "pr15", "image": "/images/business/portal-thumbnail.jpg", "title": "Concept Store — Spring Edit" }
+  ] },
+  "u9": { "id": "u9", "name": "Théo Laurent", "title": "Content Creator", "location": "Lyon, FR", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 24700, "following": 180, "projects": 61, "about": "Fashion content creator and photographer documenting emerging designers across Europe.", "skills": ["Photography", "Content Creation", "Videography"], "portfolio": [
+    { "id": "pr16", "image": "/images/about-us/about-banner.jpg", "title": "Emerging Designers Series" },
+    { "id": "pr17", "image": "/images/about-us/our-vision-2.jpg", "title": "Paris Fashion Week — Street Style" }
+  ] },
+  "demo-user": { "id": "demo-user", "name": "You", "title": "Creative Professional", "location": "Trendsapio", "avatar": "/images/common-avatar.png", "cover": "/images/about-us/about-banner.jpg", "followers": 0, "following": 0, "projects": 0, "about": "This is your profile in demo mode — start posting to build it out.", "skills": [], "portfolio": [] }
+}

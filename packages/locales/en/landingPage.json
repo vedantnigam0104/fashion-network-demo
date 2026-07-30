@@ -1,0 +1,57 @@
+{
+  "hero": {
+    "title": "Collaborate with Trendsetters and Artists Worldwide",
+    "description": "Join the creative talent marketplace. Showcase your fashion and artistic intelligence.",
+    "cta": {
+      "becomeATrendsetter": "Become a Trendsetter",
+      "hireTalent": "Hire Talent"
+    }
+  },
+  "shareWork": {
+    "title": "Trendsapio connects diverse talent from creative industries with brands that need fresh ideas.",
+    "cta": {
+      "shareYourWork": "Share Your Work"
+    }
+  },
+  "explore": {
+    "title": "Explore the World of Trendsetters",
+    "description": "Browse Next Gen Artists through our categories.",
+    "categories": [
+      "Models",
+      "Designers",
+      "Make-up",
+      "Artists",
+      "Stylists",
+      "Photographers",
+      "Actors",
+      "Musicians",
+      "Trainers",
+      "Dancers",
+      "Others"
+    ]
+  },
+  "featured": {
+    "title": "Featured Trendsetters"
+  },
+  "showcase": {
+    "title": "Showcase Your Projects",
+    "subtitle": "Create your portfolios and showcase your work in Creative Talent Pools. Collaborate with Industry peers & give life to your next big project.",
+    "cta": {
+      "createPortfolio": "Create Portfolio"
+    }
+  },
+  "hire": {
+    "title": "Hire On Demand",
+    "subtitle": "Create Portals, Post jobs. Cast & promote talent. Let trendsetters find your projects. Trendsapio handles your onboarding needs.",
+    "cta": {
+      "startHiring": "Start Hiring"
+    }
+  },
+  "network": {
+    "title": "Build a Network That Works",
+    "subtitle": "Build a community of like-minded trendsetters and link with brands & business across the globe.",
+    "cta": {
+      "connectNow": "Connect Now"
+    }
+  }
+}

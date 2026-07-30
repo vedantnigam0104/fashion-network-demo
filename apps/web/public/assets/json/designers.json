@@ -1,0 +1,8 @@
+[
+  { "id": "d1", "name": "Elena Voss", "title": "Avant-Garde Designer", "location": "Paris, FR", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-vision-2.jpg", "followers": 12400, "rating": 4.9, "tags": ["Couture", "Sustainable"] },
+  { "id": "d2", "name": "Marcus Lin", "title": "Streetwear Creative Director", "location": "Seoul, KR", "avatar": "/images/about-us/our-mission-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 9800, "rating": 4.8, "tags": ["Streetwear", "Menswear"] },
+  { "id": "d3", "name": "Amara Okafor", "title": "Textile & Print Designer", "location": "Lagos, NG", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-mission-2.jpg", "followers": 15200, "rating": 5.0, "tags": ["Print", "Textile"] },
+  { "id": "d4", "name": "Sofia Marchetti", "title": "Bridal Couture Designer", "location": "Milan, IT", "avatar": "/images/about-us/our-vision-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 21000, "rating": 4.9, "tags": ["Bridal", "Luxury"] },
+  { "id": "d5", "name": "Jonah Reyes", "title": "Footwear Designer", "location": "Manila, PH", "avatar": "/images/about-us/about-us-2.jpg", "cover": "/images/about-us/our-vision-2.jpg", "followers": 7600, "rating": 4.7, "tags": ["Footwear", "Accessories"] },
+  { "id": "d6", "name": "Nadia Petrova", "title": "Editorial Stylist", "location": "New York, US", "avatar": "/images/about-us/our-mission-2.jpg", "cover": "/images/about-us/about-banner.jpg", "followers": 18300, "rating": 4.9, "tags": ["Editorial", "Styling"] }
+]

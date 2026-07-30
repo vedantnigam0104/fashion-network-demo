@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p1",
+    "author": { "id": "u1", "name": "Elena Voss", "title": "Avant-Garde Designer", "avatar": "/images/about-us/about-us-2.jpg" },
+    "image": "/images/about-us/our-vision-2.jpg",
+    "caption": "Behind the scenes of our SS26 capsule — three weeks of draping, unraveled.",
+    "tags": ["Couture", "BehindTheScenes"],
+    "likes": 342,
+    "comments": [
+      { "id": "c1", "author": "Marcus Lin", "avatar": "/images/about-us/our-mission-2.jpg", "text": "This texture work is insane 🔥" },
+      { "id": "c2", "author": "Amara Okafor", "avatar": "/images/about-us/about-us-2.jpg", "text": "Need this in my closet immediately" }
+    ],
+    "timestamp": "2h ago"
+  },
+  {
+    "id": "p2",
+    "author": { "id": "u2", "name": "Marcus Lin", "title": "Streetwear Creative Director", "avatar": "/images/about-us/our-mission-2.jpg" },
+    "image": "/images/about-us/about-banner.jpg",
+    "caption": "Casting wrapped for the Autumn lookbook. Thank you to everyone who applied — announcing the final lineup this week.",
+    "tags": ["Casting", "Streetwear"],
+    "likes": 198,
+    "comments": [
+      { "id": "c3", "author": "Sofia Marchetti", "avatar": "/images/about-us/our-vision-2.jpg", "text": "So excited for this one!" }
+    ],
+    "timestamp": "5h ago"
+  },
+  {
+    "id": "p3",
+    "author": { "id": "u3", "name": "Sofia Marchetti", "title": "Bridal Couture Designer", "avatar": "/images/about-us/our-vision-2.jpg" },
+    "image": "/images/castings/castings-banner.png",
+    "caption": "Our Milan atelier is officially open for private fittings. Link in profile to book.",
+    "tags": ["Bridal", "Milan"],
+    "likes": 521,
+    "comments": [
+      { "id": "c4", "author": "Nadia Petrova", "avatar": "/images/about-us/our-mission-2.jpg", "text": "Congratulations!! 🤍" },
+      { "id": "c5", "author": "Jonah Reyes", "avatar": "/images/about-us/about-us-2.jpg", "text": "Milan trip incoming" }
+    ],
+    "timestamp": "1d ago"
+  },
+  {
+    "id": "p4",
+    "author": { "id": "u4", "name": "Amara Okafor", "title": "Textile & Print Designer", "avatar": "/images/about-us/about-us-2.jpg" },
+    "image": "/images/events/events-banner-image.jpg",
+    "caption": "Print development from our Lagos studio — hand-dyed, small batch, zero waste.",
+    "tags": ["Textile", "Sustainable"],
+    "likes": 276,
+    "comments": [],
+    "timestamp": "1d ago"
+  },
+  {
+    "id": "p5",
+    "author": { "id": "u5", "name": "Nadia Petrova", "title": "Editorial Stylist", "avatar": "/images/about-us/our-mission-2.jpg" },
+    "image": "/images/about-us/our-vision-2.jpg",
+    "caption": "Editorial shoot for the Winter issue — full credits and BTS video coming to my portfolio tomorrow.",
+    "tags": ["Editorial", "Styling"],
+    "likes": 410,
+    "comments": [
+      { "id": "c6", "author": "Elena Voss", "avatar": "/images/about-us/about-us-2.jpg", "text": "The styling on this is masterclass" }
+    ],
+    "timestamp": "2d ago"
+  }
+]

@@ -1,0 +1,38 @@
+{
+  "extends": "../../tsconfig.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@/*": ["./*"]
+    },
+    "plugins": [
+      {
+        "name": "next"
+      }
+    ],
+    "jsx": "preserve",
+    "allowJs": true,
+    "noUncheckedIndexedAccess": false
+  },
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    "**/*.cjs",
+    "**/*.mjs",
+    ".next/types/**/*.ts",
+    "../../packages/ui/Card/card.tsx",
+    "../../packages/ui/Dialog/dialog.tsx",
+    "../../packages/ui/Avatar/avatar.tsx",
+    "../../packages/ui/Command/command.tsx",
+    "../../packages/ui/Calendar/calendar.tsx",
+    "../../packages/ui/Tooltip/tooltip.tsx",
+    "../../packages/ui/Toast/sonner.tsx",
+    "../../packages/ui/PhoneField/PhoneField.tsx",
+    "../../packages/ui/Separator/separator.tsx",
+    "../../packages/ui/switch.tsx",
+    "../../packages/ui/ToggleGroup/toggle-group.tsx",
+    "../../packages/ui/Toggle/toggle.tsx"
+  ],
+  "exclude": ["eslint.config.mjs", "node_modules"]
+}

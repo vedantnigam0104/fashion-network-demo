@@ -1,0 +1,54 @@
+[
+  {
+    "id": "ev1",
+    "name": "Trendsapio Fashion Week — SS25",
+    "image": "/images/events/events-banner-image.jpg",
+    "date": "2027-09-12",
+    "location": "New York, US",
+    "organizer": "Trendsapio",
+    "organizerLogo": "/images/common-avatar.png",
+    "description": "The flagship showcase for emerging and established designers, featuring runway shows, press previews, and industry panels across three days.",
+    "attendees": 3200,
+    "price": "From $150",
+    "category": "Runway Show"
+  },
+  {
+    "id": "ev2",
+    "name": "Emerging Designers Showcase",
+    "image": "/images/castings/castings-banner.png",
+    "date": "2027-10-03",
+    "location": "Paris, FR",
+    "organizer": "Atelier Lumière",
+    "organizerLogo": "/images/about-us/our-mission-2.jpg",
+    "description": "A curated showcase spotlighting ten emerging designers selected from an open call, with a panel of industry buyers in attendance.",
+    "attendees": 1800,
+    "price": "Free",
+    "category": "Showcase"
+  },
+  {
+    "id": "ev3",
+    "name": "Sustainable Fashion Summit",
+    "image": "/images/events/events-banner-image.jpg",
+    "date": "2027-11-20",
+    "location": "Copenhagen, DK",
+    "organizer": "Copenhagen Studio House",
+    "organizerLogo": "/images/about-us/our-vision-2.jpg",
+    "description": "A full-day summit on sustainable production, textile innovation, and circular fashion, with talks from leading sustainable brands.",
+    "attendees": 2100,
+    "price": "From $85",
+    "category": "Summit"
+  },
+  {
+    "id": "ev4",
+    "name": "Runway Revival — Milan",
+    "image": "/images/castings/castings-banner.png",
+    "date": "2028-01-15",
+    "location": "Milan, IT",
+    "organizer": "Villa Rosetta",
+    "organizerLogo": "/images/about-us/our-mission-2.jpg",
+    "description": "An intimate runway event in Milan's Brera district, celebrating independent Italian designers with a private courtyard reception.",
+    "attendees": 2600,
+    "price": "From $200",
+    "category": "Runway Show"
+  }
+]

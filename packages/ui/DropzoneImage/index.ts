@@ -1,0 +1,1 @@
+export { DropzoneImage } from './DropzoneImage';
