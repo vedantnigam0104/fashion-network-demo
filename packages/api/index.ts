@@ -8,3 +8,4 @@ export * from './src/profile-utils';
 export * from './src/user';
 export * from './src/userContacts';
 export * from './src/websocket';
+export * from './src/collaboration';

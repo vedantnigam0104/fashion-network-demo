@@ -35,7 +35,7 @@ import {
 } from '@shared/ui';
 import { lookUps } from '@shared/ui/constants/look-ups';
 import { useSaveCollab } from '@shared/query';
-import type { CollabItem } from '@shared/api/src/collaboration';
+import type { CollabItem } from '@shared/api';
 
 function getLookupOptions(category: string): Option[] {
   const cat = lookUps.find((l) => l.name === category);

@@ -485,7 +485,10 @@ export default function Conversation({
 
   /* handleSend: send via socket, on success append optimistic + patch & refetch messages */
   const handleSend = useCallback(
-    async (text: string, messageType: string = 'TEXT') => {
+    async (
+  text: string,
+  messageType: 'TEXT' | 'IMAGE' | 'VIDEO' = 'TEXT'
+) => {
       if (!currentUserId) {
         console.warn('[Conversation] cannot send - missing currentUserId');
         return;

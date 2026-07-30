@@ -51,6 +51,9 @@ importers:
       '@radix-ui/react-tooltip':
         specifier: ^1.2.8
         version: 1.2.8(@types/react-dom@19.0.2(@types/react@19.0.2))(@types/react@19.0.2)(react-dom@19.0.0(react@19.0.0))(react@19.0.0)
+      '@shared/api':
+        specifier: workspace:0.1.0
+        version: link:../../packages/api
       '@shared/locales':
         specifier: workspace:0.1.0
         version: link:../../packages/locales
