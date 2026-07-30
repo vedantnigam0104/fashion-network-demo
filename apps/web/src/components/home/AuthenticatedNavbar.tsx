@@ -66,7 +66,7 @@ const AuthenticatedNavbar: FC<AuthenticatedNavbarProps> = ({
   // used across Settings/My Profile.
   const isLoading = false;
   const data = { result: { firstName: 'Alex', lastName: 'Morgan', profileImageUrl: '/images/about-us/about-us-2.jpg' } };
-  const associatesData = { result: [] };
+  const associatesData: any[] = [];
   const demoNotifs = useDemoNotifications();
   const unreadNotificationCount = demoNotifs.unreadCount;
 
