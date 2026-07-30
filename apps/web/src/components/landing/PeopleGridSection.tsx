@@ -89,7 +89,7 @@ export default function PeopleGridSection({
                 key={p.id}
                 whileHover={{ y: -4 }}
                 className="group overflow-hidden rounded-2xl border border-neutral-200 bg-white transition-shadow hover:shadow-lg dark:border-neutral-800 dark:bg-neutral-900">
-                <Link href="/user-registration">
+                <Link href={`/${dataType}/${p.id}`}>
                   <div className="relative aspect-[4/3] overflow-hidden bg-neutral-100">
                     <Image
                       src={p.cover ?? p.avatar}

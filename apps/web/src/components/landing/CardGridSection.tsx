@@ -99,7 +99,7 @@ export default function CardGridSection({
                   key={item.id}
                   whileHover={{ y: -4 }}
                   className={`group overflow-hidden rounded-2xl border transition-shadow hover:shadow-lg ${dark ? 'border-white/10 bg-white/5' : 'border-neutral-200 bg-white dark:border-neutral-800 dark:bg-neutral-900'}`}>
-                  <Link href="/user-registration">
+                  <Link href={`/${dataType}/${item.id}`}>
                     <div className="relative aspect-[16/10] w-full overflow-hidden bg-neutral-100">
                       <Image
                         src={item.image ?? item.avatar ?? '/images/events/events-banner-image.jpg'}
