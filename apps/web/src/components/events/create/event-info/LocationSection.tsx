@@ -1,10 +1,26 @@
 // @/src/components/form/steps/event-info/LocationSection.tsx
+'use client';
+
 import React, { useRef } from 'react';
 import { useFormContext } from '@/src/context/event-context';
 import { CountrySelect, Input, Label, Separator } from '@shared/ui';
-import { MapPin } from 'lucide-react'; // placeholder icon - replace if needed
+import { MapPin } from 'lucide-react';
 import ReactGoogleAutocomplete from 'react-google-autocomplete';
-import { GooglePlace } from '@/src/app/(dashboard)/business/edit/page';
+
+interface GooglePlace {
+  name?: string;
+  address_components?: {
+    long_name: string;
+    short_name: string;
+    types: string[];
+  }[];
+  geometry?: {
+    location: {
+      lat: () => number;
+      lng: () => number;
+    };
+  };
+}
 
 export default function LocationSection() {
   const { form, setField, setTouched, setError, errors } = useFormContext();
@@ -28,20 +44,22 @@ export default function LocationSection() {
       if (types.includes('locality')) {
         cityName = component.long_name;
       }
+
       if (types.includes('administrative_area_level_1')) {
         stateName = component.long_name;
         displayValue = displayValue + ', ' + component.long_name;
       }
+
       if (types.includes('country')) {
         countryName = component.long_name;
       }
     });
+
     setField('venue', cityName);
     setField('city', cityName);
     setField('state', stateName);
     setField('country', countryName);
 
-    // Clear any existing errors
     if (errors.venue) {
       setError('venue', undefined);
     }
@@ -54,21 +72,26 @@ export default function LocationSection() {
           <h3 className="text-2xl font-semibold">Location</h3>
           <p className="mt-1 text-sm text-muted-foreground">
             Assist local individuals in finding your event and provide attendees
-            with the event's location.
+            with the event&apos;s location.
           </p>
         </div>
+
         <div className="mt-1">
           <MapPin size={40} color="gray" />
         </div>
       </div>
+
       <Separator />
 
       <div>
         <Label>Venue Location *</Label>
+
         <ReactGoogleAutocomplete
           ref={autocompleteRef}
           apiKey={googleMapsApiKey}
-          onPlaceSelected={handleVenueLocationChange}
+          onPlaceSelected={(place) =>
+            handleVenueLocationChange(place as GooglePlace)
+          }
           options={{
             types: ['establishment', 'geocode'],
             fields: ['address_components', 'geometry', 'name'],
@@ -78,17 +101,22 @@ export default function LocationSection() {
           value={form.venue}
           onChange={(e) => {
             setField('venue', e.currentTarget.value);
+
             if (errors.venue) {
               setError('venue', undefined);
             }
           }}
           onBlur={() => {
             setTouched('venue', true);
+
             if (!form.venue || form.venue.trim() === '') {
               setError('venue', 'Venue is required');
-            } else setError('venue', undefined);
+            } else {
+              setError('venue', undefined);
+            }
           }}
         />
+
         {errors.venue ? (
           <span className="mt-1 text-sm text-red-500">{errors.venue}</span>
         ) : null}
@@ -96,6 +124,7 @@ export default function LocationSection() {
 
       <div>
         <Label>Street Address</Label>
+
         <Input
           className="bg-white dark:bg-[#242526]"
           value={form.street ?? ''}
@@ -103,6 +132,7 @@ export default function LocationSection() {
           onBlur={() => setTouched('street', true)}
           placeholder="Street address"
         />
+
         {errors.street ? (
           <span className="mt-1 text-sm text-red-500">{errors.street}</span>
         ) : null}
@@ -111,18 +141,23 @@ export default function LocationSection() {
       <div className="grid grid-cols-1 gap-4 md:grid-cols-2">
         <div>
           <Label>City *</Label>
+
           <Input
             className="bg-white dark:bg-[#242526]"
             value={form.city ?? ''}
             onChange={(e) => setField('city', e.target.value)}
             onBlur={() => {
               setTouched('city', true);
+
               if (!form.city || form.city.trim() === '') {
                 setError('city', 'City is required');
-              } else setError('city', undefined);
+              } else {
+                setError('city', undefined);
+              }
             }}
             placeholder="City"
           />
+
           {errors.city ? (
             <span className="mt-1 text-sm text-red-500">{errors.city}</span>
           ) : null}
@@ -130,6 +165,7 @@ export default function LocationSection() {
 
         <div>
           <Label>State</Label>
+
           <Input
             className="bg-white dark:bg-[#242526]"
             value={form.state ?? ''}
@@ -137,6 +173,7 @@ export default function LocationSection() {
             onBlur={() => setTouched('state', true)}
             placeholder="State"
           />
+
           {errors.state ? (
             <span className="mt-1 text-sm text-red-500">{errors.state}</span>
           ) : null}
@@ -150,32 +187,34 @@ export default function LocationSection() {
             onChange={(val: string) => setField('country', val)}
             triggerClassName="bg-white dark:bg-[#242526]"
             placeholder="Select country"
-            // onBlur={() => {
-            //   setTouched('country', true);
-            //   if (!form.country || form.country.trim() === '') {
-            //     setError('country', 'Country is required');
-            //   } else setError('country', undefined);
-            // }}
           />
+
           {errors.country ? (
-            <span className="mt-1 text-sm text-red-500">{errors.country}</span>
+            <span className="mt-1 text-sm text-red-500">
+              {errors.country}
+            </span>
           ) : null}
         </div>
 
         <div>
           <Label>Zip Code *</Label>
+
           <Input
             className="bg-white dark:bg-[#242526]"
             value={form.zip ?? ''}
             onChange={(e) => setField('zip', e.target.value)}
             onBlur={() => {
               setTouched('zip', true);
+
               if (!form.zip || form.zip.trim() === '') {
                 setError('zip', 'Zip Code is required');
-              } else setError('zip', undefined);
+              } else {
+                setError('zip', undefined);
+              }
             }}
             placeholder="Postal / ZIP code"
           />
+
           {errors.zip ? (
             <p className="mt-1 text-sm text-red-500">{errors.zip}</p>
           ) : null}
