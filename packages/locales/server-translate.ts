@@ -56,9 +56,7 @@ export function tServer<T = string | string[]>(
     console.log(
       'Available files in packages/locales:',
       fs.existsSync(path.join(projectRoot, 'packages', 'locales'))
-        ? fs.readdirSync(path.join(projectRoot, 'packages', 'locales'), {
-            recursive: true,
-          })
+        ? fs.readdirSync(path.join(projectRoot, 'packages', 'locales'))
         : 'packages/locales directory not found',
     );
     return key;

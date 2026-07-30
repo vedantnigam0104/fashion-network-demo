@@ -1,4 +1,4 @@
-import { PrismaClient } from '@prisma/client';
+/*import { PrismaClient } from '@prisma/client';
 
 declare global {
   // allow global `var` declarations
@@ -17,4 +17,4 @@ export const prisma =
 
 if (process.env.NODE_ENV !== 'production') {
   global.prisma = prisma;
-}
+}*/
