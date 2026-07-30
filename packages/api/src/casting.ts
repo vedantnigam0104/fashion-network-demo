@@ -289,7 +289,7 @@ export const saveProjectDetailApi = async (
   return data;
 };
 
-export interface CastingRoleDto {
+export interface CastingRoleDtoResponse {
   castingRoleId?: number | string;
   roleTitle: string;
   roleTitleType: string;
