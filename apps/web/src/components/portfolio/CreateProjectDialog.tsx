@@ -256,7 +256,7 @@ export default function CreateProjectDialog({
                   Project Title *
                 </Label>
                 <Input
-                  placeholder="Trendsapio"
+                  placeholder="THREADWIRE"
                   value={title}
                   onChange={(e) => setTitle(e.target.value)}
                   className={cn(errors.title && 'border-red-500')}
@@ -427,7 +427,7 @@ export default function CreateProjectDialog({
                     variant="outline"
                     className="rounded-full bg-white text-neutral-900 hover:bg-neutral-50 dark:bg-neutral-100 dark:text-neutral-900 dark:hover:bg-white"
                     onClick={() => setInviteOpen(true)}>
-                    Invite Collaborator to Trendsapio
+                    Invite Collaborator to THREADWIRE
                   </Button>
                 </div>
               </div>

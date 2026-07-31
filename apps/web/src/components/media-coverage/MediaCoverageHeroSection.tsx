@@ -9,7 +9,7 @@ const MediaCoverageHeroSection = () => {
           <div className="xl:w-9/12">
             <div className="main-heading">
               <h1 className="text-md !max-w-full lg:!text-[clamp(3rem,calc(1.404vw+2.737rem),3.5rem)] lg:leading-[67.2px] xl:!max-w-[75%] 2xl:!max-w-[80%]">
-                View latest press releases and media coverage of Trendsapio to
+                View latest press releases and media coverage of THREADWIRE to
                 check the latest updates and stories.
               </h1>
             </div>

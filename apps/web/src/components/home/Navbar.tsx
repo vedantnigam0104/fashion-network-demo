@@ -60,26 +60,18 @@ const Navbar = () => {
 
           {/* Navigation Links - Beside Logo */}
           <div className="mb-1 ml-10 hidden font-helveticaNeue text-[14px] font-medium text-foreground md:flex">
-            {/* Castings Link */}
-            <div className="group relative mr-9 cursor-pointer leading-6">
-              <Link
-                href="/castings"
-                className="inline-block before:absolute before:bottom-0 before:left-0 before:h-[2px] before:w-0 before:bg-red-500 before:transition-all before:duration-300 group-hover:before:w-full dark:text-white">
-                Castings
-              </Link>
-            </div>
             {/*
-              Previously: 'Events' and 'Business' both linked to `href="#"`
-              (dead links). Fashion Week and Marketplace were missing
-              entirely. Matches Angular's real header.component.html exactly:
-              Events/Fashion Week/Marketplace are external links out to
-              trendsap.io (Angular's own marketing site, not part of this
-              app), while Business is a real internal route.
+              All of these now point to the real, ungated feature pages
+              (same components/UI shown to authenticated users) rather
+              than a separate old public page or an external trendsap.io
+              link -- per explicit request, no login required to use
+              Castings, Events, or Venues, and no more Fashion Week /
+              Marketplace links out to trendsap.io.
             */}
             {[
-              { label: 'Events', href: 'https://trendsap.io/events/', external: true },
-              { label: 'Fashion Week', href: 'https://trendsap.io/fashion-week/', external: true },
-              { label: 'Marketplace', href: 'https://trendsap.io/marketplace/', external: true },
+              { label: 'Castings', href: '/castings/list', external: false },
+              { label: 'Events', href: '/events', external: false },
+              { label: 'Venues', href: '/venues', external: false },
               { label: 'Business', href: '/business', external: false },
             ].map((item) => (
               <div

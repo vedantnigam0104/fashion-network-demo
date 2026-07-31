@@ -8,7 +8,7 @@ import { Button } from '@shared/ui';
 import { useFormContext } from '@/src/context/event-context';
 import { Ticket } from 'lucide-react';
 import { mapServerErrorsToForm } from '@/src/lib/error-mapper';
-import { useSaveEventDetails, useSaveTickets } from '@shared/query';
+import { useSaveEventDetails, useSaveTickets } from '@/src/services/mockEventHooks';
 import { serializeFormToTicketsPayload } from '@/src/lib/event-serializer';
 
 export default function TicketsStep() {

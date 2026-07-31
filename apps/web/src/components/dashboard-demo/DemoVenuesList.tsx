@@ -40,13 +40,22 @@ export default function DemoVenuesList() {
 
   return (
     <div className="mx-auto max-w-6xl px-4 py-8">
-      <h1 className="mb-2 text-3xl font-semibold tracking-tight text-neutral-900 md:text-4xl">
-        Venues
-      </h1>
-      <p className="mb-6 max-w-2xl text-base text-neutral-500">
-        Book runway halls, studio lofts, showrooms and galleries for your
-        next show, shoot, or sample sale.
-      </p>
+      <div className="mb-6 flex flex-wrap items-end justify-between gap-4">
+        <div>
+          <h1 className="mb-2 text-3xl font-semibold tracking-tight text-neutral-900 md:text-4xl">
+            Venues
+          </h1>
+          <p className="max-w-2xl text-base text-neutral-500">
+            Book runway halls, studio lofts, showrooms and galleries for your
+            next show, shoot, or sample sale.
+          </p>
+        </div>
+        <Link
+          href="/venues/create"
+          className="rounded-full bg-[#D4AF37] px-6 py-2.5 text-sm font-semibold text-neutral-900 transition-all hover:scale-[1.02] hover:bg-[#c4a030]">
+          List a Venue
+        </Link>
+      </div>
 
       <div className="mb-8 flex flex-wrap gap-2">
         {VENUE_TYPES.map((t) => (

@@ -24,7 +24,7 @@ export default function TestimonialsSection() {
           Success stories from our community
         </h2>
         <p className="mt-2 text-sm text-neutral-500">
-          Real people, real bookings, real careers built on Trendsapio.
+          Real people, real bookings, real careers built on THREADWIRE.
         </p>
       </div>
 

@@ -14,15 +14,15 @@ export default function PrivacyPolicyPage() {
 
         <p className="mt-6 text-justify text-[14px] font-normal leading-[24px]">
           The Privacy Policy set forth below describes the practices which
-          Trendsapio employs in an attempt to protect any personal information
+          THREADWIRE employs in an attempt to protect any personal information
           provided on this website or mobile application.
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           All information contained on this website, including these Terms of
-          Use and the Privacy Policy, may be changed without notice. Trendsapio
+          Use and the Privacy Policy, may be changed without notice. THREADWIRE
           makes no guarantees or warranties, express or implied, with regard to
           the availability, accuracy, use, or security of this website.
-          Trendsapio is not responsible for any claims, liabilities, or damages
+          THREADWIRE is not responsible for any claims, liabilities, or damages
           which arise out of the use of this website or mobile application, or
           the inability to use this website.
         </p>
@@ -83,8 +83,8 @@ export default function PrivacyPolicyPage() {
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           To notify us about the exercise of your rights, please visit{' '}
-          <a href="mailto:support@Trendsapio.com" className="underline">
-            support@Trendsapio.com
+          <a href="mailto:support@THREADWIRE.com" className="underline">
+            support@THREADWIRE.com
           </a>
           . If you notify us that you are exercising your rights with regards to
           your personal information, you have the right to have your information
@@ -101,7 +101,7 @@ export default function PrivacyPolicyPage() {
           understand and save your preferences for future visits, keep track of
           advertisements and compile aggregate data about site traffic and site
           interaction so that we can offer better site experiences and tools in
-          the future. Trendsapio may contract with third party service providers
+          the future. THREADWIRE may contract with third party service providers
           to understand the data we collect. We do not sell the data or allow
           the third party contractors to use the data in any manner except to
           help us conduct and improve our business.
@@ -185,13 +185,13 @@ export default function PrivacyPolicyPage() {
           Third party links
         </h2>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          As part of the services provided on this website, Trendsapio may
+          As part of the services provided on this website, THREADWIRE may
           include access to the links of third-party websites. This Privacy
           Policy does not apply to any third-party web sites. It is your
           responsibility to review any policies and/or procedures regarding
           privacy which are employed by any third-party website that you visit.
-          Trendsapio does not guarantee that third-party websites do not contain
-          viruses, nor does Trendsapio assure their accuracy. Trendsapio does
+          THREADWIRE does not guarantee that third-party websites do not contain
+          viruses, nor does THREADWIRE assure their accuracy. THREADWIRE does
           not endorse the content of other websites and takes no responsibility
           for any claims, liabilities, or damages which arise as a result of
           your use of other websites.

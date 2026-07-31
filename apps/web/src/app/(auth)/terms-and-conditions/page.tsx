@@ -14,11 +14,11 @@ export default function TermsAndConditionsPage() {
 
         <h2 className="mt-8 text-[25px] font-medium leading-[29px]">
           Subscription Terms, Fees, and Payments; Automatic Renewal and
-          Cancellation for Trendsapio
+          Cancellation for THREADWIRE
         </h2>
 
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          Trendsapio provides a range of subscription options on Trendsapio.com,
+          THREADWIRE provides a range of subscription options on THREADWIRE.com,
           including month-to-month, semi-annual (6-month), and annual (12-month)
           plans for all premium services, except for print publication
           subscriptions, which are exclusively available on annual (12-month)
@@ -34,11 +34,11 @@ export default function TermsAndConditionsPage() {
           the chosen subscription program (annually, semiannually, or monthly)
           unless you choose to opt out or cancel by following the instructions
           in these terms of use. By subscribing to the premium services, you
-          authorize Trendsapio to charge the applicable recurring subscription
+          authorize THREADWIRE to charge the applicable recurring subscription
           fees to your credit or debit card. In some instances, when you
           subscribe to a free trial of the premium services, you may be required
           to authorize, and by accepting these terms of use, you expressly
-          authorize Trendsapio to charge the applicable recurring subscription
+          authorize THREADWIRE to charge the applicable recurring subscription
           fees to your credit or debit card upon the expiration of the free
           trial.
         </p>
@@ -47,7 +47,7 @@ export default function TermsAndConditionsPage() {
           Upon initial subscription, your credit or debit card is charged
           immediately for the initial term at the prevailing fee. For free
           trials, there is no charge during the trial period. Unless you notify
-          Trendsapio of your decision to terminate your subscription or free
+          THREADWIRE of your decision to terminate your subscription or free
           trial, it will automatically renew at the end of each term or free
           trial (if applicable) at the then-current fee.
         </p>
@@ -63,14 +63,14 @@ export default function TermsAndConditionsPage() {
         </p>
 
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          Trendsapio reserves the right, at its sole discretion, to suspend
+          THREADWIRE reserves the right, at its sole discretion, to suspend
           access to your account or deactivate your account without notice if
-          Trendsapio is unable to process your payment or if payment is past
+          THREADWIRE is unable to process your payment or if payment is past
           due, regardless of the amount. You agree to pay any outstanding
           balance in full within thirty (30) days of cancellation or termination
           of your subscription. You may update any of your billing information,
           including a change to your desired billing payment method, through
-          your account settings on Trendsapio.com.
+          your account settings on THREADWIRE.com.
         </p>
 
         <h2 className="mt-8 text-[25px] font-medium leading-[29px]">
@@ -98,7 +98,7 @@ export default function TermsAndConditionsPage() {
         </h3>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           You may terminate enrollment in automatic renewal at any time by
-          contacting Trendsapio online, emailing{' '}
+          contacting THREADWIRE online, emailing{' '}
           <a href="mailto:support@trendsapio.com" className="underline">
             support@trendsapio.com
           </a>
@@ -112,7 +112,7 @@ export default function TermsAndConditionsPage() {
           Unauthorized Charges:
         </h3>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          You acknowledge and agree that you, and not Trendsapio, are
+          You acknowledge and agree that you, and not THREADWIRE, are
           responsible for paying any amounts billed to your credit or debit card
           by a third party that was not authorized by you.
         </p>
@@ -121,9 +121,9 @@ export default function TermsAndConditionsPage() {
           Billing Discrepancies:
         </h3>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          Unless you notify Trendsapio of any discrepancies within forty five
+          Unless you notify THREADWIRE of any discrepancies within forty five
           (45) days after they first appear on your payment statement, they will
-          be deemed accepted by you, and you release Trendsapio from all
+          be deemed accepted by you, and you release THREADWIRE from all
           liabilities and claims of loss resulting from any such error or
           discrepancy.
         </p>
@@ -132,7 +132,7 @@ export default function TermsAndConditionsPage() {
           Fees Subject to Change:
         </h3>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          Trendsapio provides various subscription plans, each with unique
+          THREADWIRE provides various subscription plans, each with unique
           features and pricing. As a user, you can choose the plan that fits
           your requirements and eligibility. Payment for subscriptions will
           align with the selected plan. Prices and features of the plans may be
@@ -192,7 +192,7 @@ export default function TermsAndConditionsPage() {
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           Notwithstanding the above, refunds for casting notices listed in print
-          editions of Trendsapio Magazine are governed by a separate policy,
+          editions of THREADWIRE Magazine are governed by a separate policy,
           found under the print options section.
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
@@ -223,15 +223,15 @@ export default function TermsAndConditionsPage() {
         </h3>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           Notwithstanding sections 10.1 - 10.6, the following terms relate
-          solely to purchasing a subscription to Trendsapio via the Trendsapio
-          Casting iOS App through the Apple App Store. The Trendsapio app is
+          solely to purchasing a subscription to THREADWIRE via the THREADWIRE
+          Casting iOS App through the Apple App Store. The THREADWIRE app is
           free to download, and all users can view and search available casting
           notices. Upgrading to a subscription allows users to build a
           professional talent profile and apply to all casting notices available
-          on Trendsapio.
+          on THREADWIRE.
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
-          If you choose to purchase a subscription to Trendsapio, your payment
+          If you choose to purchase a subscription to THREADWIRE, your payment
           will be charged to your iTunes account at confirmation of purchase.
           Your subscription will automatically renew each month or year 24 hours
           before the end of the current period unless auto-renew is turned off.
@@ -241,12 +241,12 @@ export default function TermsAndConditionsPage() {
           notice. Any unused portion of a free trial period, if offered, will be
           forfeited when you purchase a subscription. No cancellation of the
           current subscription is allowed during the active subscription period.
-          If you don’t choose to purchase a Trendsapio subscription, you can
-          continue to use the Trendsapio Casting app for free.
+          If you don’t choose to purchase a THREADWIRE subscription, you can
+          continue to use the THREADWIRE Casting app for free.
         </p>
         <p className="mt-3 text-justify text-[14px] font-normal leading-[24px]">
           All refund requests and cancellation requests for subscriptions
-          created in the Trendsapio Casting iOS App and processed by the Apple
+          created in the THREADWIRE Casting iOS App and processed by the Apple
           App Store must be submitted to Apple via your iTunes account.
         </p>
 
@@ -260,7 +260,7 @@ export default function TermsAndConditionsPage() {
           connection with the applicable service, product, software,
           competition, or promotion and are in addition to these terms of use.
           In the event of a conflict, the additional terms prevail over these
-          terms of use. Trendsapio may change, suspend, or discontinue any
+          terms of use. THREADWIRE may change, suspend, or discontinue any
           aspect of the websites at any time and without prior notice.
         </p>
       </section>

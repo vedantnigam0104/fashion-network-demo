@@ -4,7 +4,7 @@ import Image from 'next/image';
 import { useRouter } from 'next/navigation';
 import { useFormContext } from '@/src/context/event-context';
 import { Button } from '@shared/ui';
-import { usePublishEvent } from '@shared/query';
+import { usePublishEvent } from '@/src/services/mockEventHooks';
 import { serializeFormToPromoPayload } from '@/src/lib/event-serializer';
 import {
   Clock,

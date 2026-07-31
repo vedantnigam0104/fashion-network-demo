@@ -6,7 +6,7 @@ import { FileText, Trash2 } from 'lucide-react';
 import { useFormContext } from '@/src/context/event-context';
 import { Label, Button, Separator } from '@shared/ui';
 import Tiptap from '@/src/components/common/Tiptap';
-import { useAddUserMedia } from '@shared/query';
+import { useAddUserMedia } from '@/src/services/mockEventHooks';
 
 type MediaItem = {
   id: number; // server id if available, else 0

@@ -49,7 +49,7 @@ export function WhyChooseUsSection() {
     <section className="mx-auto max-w-7xl px-6 py-16">
       <div className="mb-10 text-center">
         <h2 className="text-2xl font-semibold tracking-tight sm:text-3xl">
-          Why creatives choose Trendsapio
+          Why creatives choose THREADWIRE
         </h2>
       </div>
       <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
@@ -82,7 +82,7 @@ export function FinalCtaSection() {
       />
       <div className="relative mx-auto max-w-2xl px-6">
         <h2 className="text-3xl font-semibold tracking-tight sm:text-4xl">
-          Your next opportunity is on Trendsapio
+          Your next opportunity is on THREADWIRE
         </h2>
         <p className="mt-3 text-white/70">
           Join thousands of designers, models, producers, and vendors

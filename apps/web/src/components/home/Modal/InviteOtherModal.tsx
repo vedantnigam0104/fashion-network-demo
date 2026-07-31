@@ -33,7 +33,7 @@ export default function InviteOtherModal({
   inviteLink,
   onSend,
   userId,
-  title = 'Invite to Trendsapio',
+  title = 'Invite to THREADWIRE',
   showCopyLink = true,
   primaryLabel = 'Send',
 }: InviteOtherModalProps) {

@@ -16,7 +16,7 @@ const Footer = () => {
             <TrendsapioFullLogo />
           </div>
           <p className="mt-4 text-sm text-muted-foreground">
-            © 2025 Trendsapio Inc. All rights reserved.
+            © 2025 THREADWIRE Inc. All rights reserved.
           </p>
         </div>
 
@@ -51,7 +51,7 @@ const Footer = () => {
               href="https://play.google.com/store/apps/details?id=com.trendsapio.app&pli=1"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Get Trendsapio on Google Play"
+              aria-label="Get THREADWIRE on Google Play"
               className="inline-block">
               <Image
                 src={PlayStoreImage}
@@ -64,7 +64,7 @@ const Footer = () => {
               href="https://apps.apple.com/th/app/trendsapio/id1597870014"
               target="_blank"
               rel="noopener noreferrer"
-              aria-label="Download Trendsapio on the App Store"
+              aria-label="Download THREADWIRE on the App Store"
               className="inline-block">
               <Image
                 src={AppStoreImage}

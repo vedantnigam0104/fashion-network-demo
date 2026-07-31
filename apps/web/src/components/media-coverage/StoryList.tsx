@@ -1,7 +1,7 @@
 import GreyLogo from '@/src/assets/stories/grey-journal-logo-dark.png';
 import StoryThumbnail1 from '@/src/assets/stories/story-thumbnail-2.jpg';
 import StoryThumbnail from '@/src/assets/stories/story-thumbnail.jpg';
-import Trendsapio from '@/src/assets/stories/Trendsapio-1.jpg';
+import THREADWIRE from '@/src/assets/stories/Trendsapio-1.jpg';
 
 import { tCustomServer } from '@/src/lib/tCustomServer';
 import Image from 'next/image';
@@ -13,7 +13,7 @@ const StoryList = () => {
       title:
         'The Founder Rebuilding Creative And Fashion Industries Helping Artists Transcend Boundaries',
       description:
-        'We got the opportunity to sit down and meet the founder of Trendsapio, the FIRST EVER GLOBAL STAGE FOR ARTISTS AND CREATORS.',
+        'We got the opportunity to sit down and meet the founder of THREADWIRE, the FIRST EVER GLOBAL STAGE FOR ARTISTS AND CREATORS.',
       link: 'https://greyjournal.net/greygang/founder-1-on-1/the-founder-rebuilding-creative-and-fashion-industries-helping-artists-transcend-boundaries/',
       dateTime: '3 Months Ago',
       source: 'Grey Journal',
@@ -28,13 +28,13 @@ const StoryList = () => {
       dateTime: '1 Month Ago',
       source: 'Grey Journal',
       srcLogo: GreyLogo,
-      image: Trendsapio,
+      image: THREADWIRE,
     },
     {
       title:
-        'Introducing Trendsapio: The Platform That Makes It Easy For Creatives To Network',
+        'Introducing THREADWIRE: The Platform That Makes It Easy For Creatives To Network',
       description:
-        'Theres a new website out there, and its called Trendsapio. Trendsapio makes it easy to get connected with other creatives, because it shouldnt be hard, to communicate and network with other creatives.',
+        'Theres a new website out there, and its called THREADWIRE. THREADWIRE makes it easy to get connected with other creatives, because it shouldnt be hard, to communicate and network with other creatives.',
       link: 'https://greyjournal.net/work/work-business/introducing-trendsapio-the-platform-that-makes-it-easy-for-creatives-to-network/',
       dateTime: '2 Weeks Ago',
       source: 'Grey Journal',

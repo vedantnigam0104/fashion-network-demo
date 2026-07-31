@@ -385,7 +385,7 @@ function NotificationsTab() {
     setPrefs((prev) => ({ ...prev, [key]: !prev[key] }));
 
   const ITEMS: [keyof typeof prefs, string][] = [
-    ['news', 'Trendsapio news, announcements, and product updates'],
+    ['news', 'THREADWIRE news, announcements, and product updates'],
     ['activity', "Important notifications about activity you've missed"],
     ['likes', 'Someone likes my portfolio item'],
     ['connections', 'Someone sends me a connection request'],

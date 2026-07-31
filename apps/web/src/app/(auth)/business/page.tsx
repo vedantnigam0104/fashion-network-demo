@@ -60,7 +60,7 @@ export default function BusinessPage() {
             className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/5 px-4 py-1.5 text-xs text-white/80 backdrop-blur"
           >
             <Sparkles size={14} className="text-[#D4AF37]" />
-            9,400+ vendors and studios on Trendsapio
+            9,400+ vendors and studios on THREADWIRE
           </motion.div>
 
           <motion.h1
@@ -71,7 +71,7 @@ export default function BusinessPage() {
           >
             Grow your business{' '}
             <span className="font-serif-accent italic text-[#D4AF37]">
-              on Trendsapio
+              on THREADWIRE
             </span>
           </motion.h1>
 
@@ -223,7 +223,7 @@ export default function BusinessPage() {
 
           <p className="mt-3 text-white/70">
             Join thousands of vendors already booking clients through
-            Trendsapio.
+            THREADWIRE.
           </p>
 
           <button

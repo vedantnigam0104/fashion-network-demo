@@ -17,25 +17,13 @@ export interface Venue {
   amenities: string[];
   verified: boolean;
   featured: boolean;
-}
-
-export interface Casting {
-  id: string;
-  title: string;
-  company: string;
-  companyLogo: string;
-  image: string;
-  category: string;
-  location: string;
-  remote: boolean;
-  type: string;
-  compensation: string;
-  deadline: string;
-  postedDate: string;
-  description: string;
-  requirements: string[];
-  applicants: number;
-  featured: boolean;
+  priceRangeLabel: string;
+  years: number;
+  website: string;
+  teamSize: number;
+  featuresList: string[];
+  capacities: { label: string; value: string; icon: string }[];
+  reviews: { id: string; name: string; initials: string; date: string; meta: string; rating: number; bullets: string[] }[];
 }
 
 export const venueService = {
@@ -52,16 +40,7 @@ export const venueService = {
   },
 };
 
-export const castingService = {
-  getCastings: async (): Promise<Casting[]> => {
-    await delay();
-    const res = await fetch('/assets/json/castings-full.json');
-    return res.json();
-  },
-  getCastingById: async (id: string): Promise<Casting | null> => {
-    await delay();
-    const res = await fetch('/assets/json/castings-full.json');
-    const all: Casting[] = await res.json();
-    return all.find((c) => c.id === id) ?? null;
-  },
-};
+// The Casting type/service that used to live here has moved to
+// castingNewService.ts, which matches Angular's castings-new module
+// (the real, active casting implementation) instead of the old
+// simplified model.

@@ -9,7 +9,7 @@ import LocationSection from './event-info/LocationSection';
 import DateTimePicker from './event-info/DateTimePicker';
 import { mapServerErrorsToForm } from '@/src/lib/error-mapper';
 import { serializeFormToInfoPayload } from '@/src/lib/event-serializer';
-import { useSaveEventInfo } from '@shared/query';
+import { useSaveEventInfo } from '@/src/services/mockEventHooks';
 import Cookies from 'js-cookie';
 import TimezoneSelect from './event-info/TimezoneSelect';
 import { useParams, useRouter } from 'next/navigation';

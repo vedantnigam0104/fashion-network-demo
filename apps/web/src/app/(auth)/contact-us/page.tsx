@@ -8,7 +8,7 @@ export default function ContactUsPage() {
   return (
     <div className="w-full">
       <section className="flex min-h-[70vh] w-full items-center justify-center bg-background px-4">
-        <h1 className="sr-only">Contact Trendsapio Support</h1>
+        <h1 className="sr-only">Contact THREADWIRE Support</h1>
         <div className="text-center">
           <p className="text-[20px] font-normal leading-[28px] text-muted-foreground">
             For help &amp; support, please reach out us at

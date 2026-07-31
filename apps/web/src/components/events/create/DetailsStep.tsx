@@ -5,7 +5,7 @@ import EventMediaSection from './details/EventMediaSection';
 import SummarySection from './details/SummarySection';
 import DescriptionSection from './details/DescriptionSection';
 import CollaboratorsSection from './details/CollaboratorSection';
-import { useSaveEventDetails } from '@shared/query';
+import { useSaveEventDetails } from '@/src/services/mockEventHooks';
 import { serializeFormToDetailsPayload } from '@/src/lib/event-serializer';
 
 export default function DetailsStep() {

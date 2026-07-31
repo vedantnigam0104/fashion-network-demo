@@ -169,7 +169,7 @@ export default function BusinessProfileShell({ userName: userName }: Props) {
         <CustomCard>
           <div className="flex h-52 items-center justify-center">
             <div className="text-2xl font-semibold text-neutral-400 dark:text-neutral-600">
-              Trendsapio
+              THREADWIRE
             </div>
           </div>
         </CustomCard>

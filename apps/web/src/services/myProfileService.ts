@@ -22,7 +22,7 @@ const DEFAULT_PROFILE: MyProfile = {
   avatar: '/images/about-us/about-us-2.jpg',
   cover: '/images/about-us/about-banner.jpg',
   about:
-    'Fashion creative building a portfolio on Trendsapio. Open to collaborations, castings, and new projects.',
+    'Fashion creative building a portfolio on THREADWIRE. Open to collaborations, castings, and new projects.',
   skills: ['Styling', 'Art Direction'],
   followers: 1240,
   following: 86,

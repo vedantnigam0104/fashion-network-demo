@@ -6,7 +6,7 @@ import PromoCard from './promo/PromoCard';
 import { Button } from '@shared/ui';
 import PromoForm from './promo/PromoForm';
 import { Ticket } from 'lucide-react';
-import { useApplyPromoCode, useSaveEventDetails } from '@shared/query';
+import { useApplyPromoCode, useSaveEventDetails } from '@/src/services/mockEventHooks';
 import { mapServerErrorsToForm } from '@/src/lib/error-mapper';
 import { serializeFormToPromoPayload } from '@/src/lib/event-serializer';
 
@@ -39,9 +39,10 @@ export default function PromoCodesStep() {
           (m) => m.serializeFormToDetailsPayload(form),
         );
         const detailsRes = await saveDetails.mutateAsync(payloadDetails);
-        if (detailsRes && detailsRes.eventId) {
-          setField('eventId', detailsRes.eventId);
-        }
+
+      if (detailsRes.success && detailsRes.result.eventId) {
+      setField("eventId", detailsRes.result.eventId);
+      }
       } catch (err: any) {
         const serverErrors = err?.response?.data?.errors;
         if (serverErrors) mapServerErrorsToForm(serverErrors, setError);

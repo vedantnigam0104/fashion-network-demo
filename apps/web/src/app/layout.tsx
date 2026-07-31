@@ -12,7 +12,7 @@ export function generateMetadata(): Metadata {
   return {
     title: {
       default:
-        'Trendsapio - Showcase Your Fashion Intelligence Across The Globe',
+        'THREADWIRE - Showcase Your Fashion Intelligence Across The Globe',
       template: '%s | Next.Js Turbo Boilerplate',
     },
     icons: {

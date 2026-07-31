@@ -5,7 +5,7 @@ import React, { useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { useFormContext } from '@/src/context/event-context';
 import { mapEventApiToForm } from '@/src/lib/error-mapper';
-import { useGetEventById } from '@shared/query';
+import { useGetEventById } from '@/src/services/mockEventHooks';
 
 export default function EventLoader({
   children,

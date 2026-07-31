@@ -21,7 +21,7 @@ import { motion } from 'framer-motion';
 import Image from 'next/image';
 import { Sparkles, MapPin, Clock, Users, Bookmark, ArrowRight } from 'lucide-react';
 import DemoAuthModal from '@/src/components/landing/DemoAuthModal';
-import { castingService, type Casting } from '@/src/services/venueCastingService';
+import { castingNewService, type Casting } from '@/src/services/castingNewService';
 
 export default function CastingsPage() {
   const [castings, setCastings] = useState<Casting[]>([]);
@@ -30,7 +30,7 @@ export default function CastingsPage() {
   const [authOpen, setAuthOpen] = useState<'login' | 'signup' | null>(null);
 
   useEffect(() => {
-    castingService.getCastings().then((data) => {
+    castingNewService.getCastings().then((data) => {
       setCastings(data);
       setLoading(false);
     });
@@ -108,16 +108,16 @@ export default function CastingsPage() {
                 onClick={() => setAuthOpen('signup')}>
                 <div className="relative aspect-[16/9] overflow-hidden bg-neutral-100">
                   <Image
-                    src={casting.image}
-                    alt={casting.title}
+                    src={casting.images[0]}
+                    alt={casting.projectTitle}
                     fill
                     className="object-cover transition-transform duration-500 group-hover:scale-105"
                   />
                   <div className="absolute left-3 top-3 flex gap-2">
                     <span className="inline-flex items-center rounded-full border border-[#D4AF37]/40 bg-[#D4AF37]/90 px-2.5 py-1 text-xs font-medium capitalize text-neutral-900">
-                      {casting.category}
+                      {casting.productionType}
                     </span>
-                    {casting.remote && (
+                    {casting.remoteOpportunity && (
                       <span className="inline-flex items-center rounded-full bg-neutral-900 px-2.5 py-1 text-xs font-medium text-white">
                         Remote
                       </span>
@@ -140,28 +140,28 @@ export default function CastingsPage() {
                 <div className="p-5">
                   <div className="flex items-start gap-3">
                     <div className="relative h-10 w-10 shrink-0 overflow-hidden rounded-lg bg-neutral-100">
-                      <Image src={casting.companyLogo} alt={casting.company} fill className="object-cover" />
+                      <Image src={casting.productionCompanyName} alt={casting.productionCompanyName} fill className="object-cover" />
                     </div>
                     <div className="min-w-0">
                       <h3 className="truncate text-base font-semibold text-neutral-900">
-                        {casting.title}
+                        {casting.projectTitle}
                       </h3>
-                      <p className="text-sm text-neutral-500">{casting.company}</p>
+                      <p className="text-sm text-neutral-500">{casting.productionCompanyName}</p>
                     </div>
                   </div>
                   <div className="mt-3 flex flex-wrap items-center gap-3 text-xs text-neutral-400">
                     <span className="flex items-center gap-1">
-                      <MapPin size={12} /> {casting.remote ? 'Remote' : casting.location}
+                      <MapPin size={12} /> {casting.remoteOpportunity ? 'Remote' : casting.location}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Users size={12} /> {casting.applicants} applicants
+                      <Users size={12} /> {casting.roles.length} role{casting.roles.length !== 1 ? 's' : ''}
                     </span>
                     <span className="flex items-center gap-1">
-                      <Clock size={12} /> Deadline {new Date(casting.deadline).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
+                      <Clock size={12} /> Expires {new Date(casting.listingExpirationDateStr).toLocaleDateString(undefined, { month: 'short', day: 'numeric' })}
                     </span>
                   </div>
                   <div className="mt-3 text-sm font-semibold text-neutral-900">
-                    {casting.compensation}
+                    {casting.compensationBudgetDetailsType}
                   </div>
                 </div>
               </motion.div>
