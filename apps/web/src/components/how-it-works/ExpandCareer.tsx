@@ -17,7 +17,7 @@ const ExpandCareer = () => {
         <div className="flex justify-center">
           <div className="md:w-2/3">
             <h2 className="font-heading text-[clamp(2.429rem,0.526vw+2.316rem,2.857rem)] font-bold">
-              Expand Your Career Potential with Trendsapio
+              Expand Your Career Potential with THREADWIRE
             </h2>
             <p className="mt-5 text-[clamp(1.143rem,0.351vw+1.068rem,1.429rem)] font-light">
               Discover how easy it is to get connected with collaborators

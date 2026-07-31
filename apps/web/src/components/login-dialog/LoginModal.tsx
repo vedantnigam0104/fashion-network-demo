@@ -328,7 +328,7 @@ const LoginModal: React.FC<MyModalProps> = ({
             <p className="mt-6 text-center text-sm">
               By Clicking Join & Continue, You Agree{' '}
               <a href="#" className="font-semibold">
-                Trendsapio User Agreement
+                THREADWIRE User Agreement
               </a>
               ,{' '}
               <a href="#" className="font-semibold">
@@ -337,7 +337,7 @@ const LoginModal: React.FC<MyModalProps> = ({
               .
             </p>
             <p className="mt-4 text-center text-sm">
-              {isLogin ? 'New to Trendsapio ? ' : 'Already a member ? '}
+              {isLogin ? 'New to THREADWIRE ? ' : 'Already a member ? '}
               <button
                 type="button"
                 onClick={() => {

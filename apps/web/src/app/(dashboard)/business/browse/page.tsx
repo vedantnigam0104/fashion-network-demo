@@ -35,7 +35,7 @@ export default function BusinessBrowsePage() {
         <div>
           <h1 className="text-3xl font-semibold tracking-tight text-neutral-900 md:text-4xl">Business</h1>
           <p className="mt-1 max-w-xl text-base text-neutral-500">
-            Discover vendors and studios, or list your own business on Trendsapio.
+            Discover vendors and studios, or list your own business on THREADWIRE.
           </p>
         </div>
         <Link

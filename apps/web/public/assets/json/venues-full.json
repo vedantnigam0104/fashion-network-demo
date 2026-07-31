@@ -4,7 +4,11 @@
     "name": "The Glasshouse Pavilion",
     "image": "/images/events/events-banner-image.jpg",
     "cover": "/images/events/events-banner-image.jpg",
-    "gallery": ["/images/events/events-banner-image.jpg", "/images/about-us/about-banner.jpg", "/images/about-us/our-vision-2.jpg"],
+    "gallery": [
+      "/images/events/events-banner-image.jpg",
+      "/images/about-us/about-banner.jpg",
+      "/images/about-us/our-vision-2.jpg"
+    ],
     "type": "rooftop",
     "city": "Brooklyn, US",
     "location": "42 Water St, Brooklyn",
@@ -13,52 +17,244 @@
     "pricePerDay": 8500,
     "rating": 4.9,
     "reviewCount": 62,
-    "amenities": ["Skyline view", "Professional lighting rig", "Sound system", "Backstage prep rooms", "Climate control", "On-site catering"],
+    "amenities": [
+      "Skyline view",
+      "Professional lighting rig",
+      "Sound system",
+      "Backstage prep rooms",
+      "Climate control",
+      "On-site catering"
+    ],
     "verified": true,
-    "featured": true
+    "featured": true,
+    "priceRangeLabel": "$8,500 - $11,900",
+    "years": 3,
+    "website": "https://theglasshousepavilion.com",
+    "teamSize": 4,
+    "featuresList": [
+      "Skyline view",
+      "Professional lighting rig",
+      "Sound system",
+      "Backstage prep rooms"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 400",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 240",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 320",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r1",
+        "name": "Sofia Marchetti",
+        "initials": "SM",
+        "date": "Mar 2027",
+        "meta": "Booked for a runway show",
+        "rating": 5,
+        "bullets": [
+          "Stunning natural light",
+          "Staff were incredibly accommodating",
+          "Would book again in a heartbeat"
+        ]
+      },
+      {
+        "id": "r2",
+        "name": "Marcus Lin",
+        "initials": "ML",
+        "date": "Feb 2027",
+        "meta": "Booked for a photoshoot",
+        "rating": 4,
+        "bullets": [
+          "Great space for editorial work",
+          "Parking was a bit tight"
+        ]
+      }
+    ]
   },
   {
     "id": "ven2",
     "name": "Atelier Noir",
     "image": "/images/castings/castings-banner.png",
     "cover": "/images/castings/castings-banner.png",
-    "gallery": ["/images/castings/castings-banner.png", "/images/about-us/our-mission-2.jpg", "/images/about-us/about-us-2.jpg"],
+    "gallery": [
+      "/images/castings/castings-banner.png",
+      "/images/about-us/our-mission-2.jpg",
+      "/images/about-us/about-us-2.jpg"
+    ],
     "type": "studio",
     "city": "Paris, FR",
-    "location": "Rue Saint-Honoré, Paris",
+    "location": "Rue Saint-Honor\u00e9, Paris",
     "description": "A minimalist blackbox studio in the heart of Paris's fashion district, favored by editorial photographers for its total lighting control and 6-meter ceilings.",
     "capacity": 180,
     "pricePerDay": 6200,
     "rating": 4.8,
     "reviewCount": 39,
-    "amenities": ["Blackout studio", "Grid ceiling rig", "Dressing rooms", "Freight elevator", "Wifi", "Parking"],
+    "amenities": [
+      "Blackout studio",
+      "Grid ceiling rig",
+      "Dressing rooms",
+      "Freight elevator",
+      "Wifi",
+      "Parking"
+    ],
     "verified": true,
-    "featured": true
+    "featured": true,
+    "priceRangeLabel": "$6,200 - $8,680",
+    "years": 4,
+    "website": "https://ateliernoir.com",
+    "teamSize": 5,
+    "featuresList": [
+      "Blackout studio",
+      "Grid ceiling rig",
+      "Dressing rooms",
+      "Freight elevator"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 180",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 108",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 144",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r2",
+        "name": "Marcus Lin",
+        "initials": "ML",
+        "date": "Feb 2027",
+        "meta": "Booked for a photoshoot",
+        "rating": 4,
+        "bullets": [
+          "Great space for editorial work",
+          "Parking was a bit tight"
+        ]
+      },
+      {
+        "id": "r3",
+        "name": "Nadia Petrova",
+        "initials": "NP",
+        "date": "Jan 2027",
+        "meta": "Booked for a private event",
+        "rating": 5,
+        "bullets": [
+          "Exactly as advertised",
+          "Loved the rooftop access"
+        ]
+      }
+    ]
   },
   {
     "id": "ven3",
     "name": "Skyline Loft",
     "image": "/images/events/events-banner-image.jpg",
     "cover": "/images/events/events-banner-image.jpg",
-    "gallery": ["/images/events/events-banner-image.jpg", "/images/about-us/about-banner.jpg"],
+    "gallery": [
+      "/images/events/events-banner-image.jpg",
+      "/images/about-us/about-banner.jpg"
+    ],
     "type": "loft",
     "city": "Chicago, US",
     "location": "West Loop, Chicago",
-    "description": "An industrial-chic loft with exposed brick and oversized windows — a favorite for sample sales and intimate showroom appointments.",
+    "description": "An industrial-chic loft with exposed brick and oversized windows \u2014 a favorite for sample sales and intimate showroom appointments.",
     "capacity": 250,
     "pricePerDay": 5400,
     "rating": 4.7,
     "reviewCount": 28,
-    "amenities": ["Exposed brick", "Natural light", "Loading dock", "Kitchenette", "Sound system"],
+    "amenities": [
+      "Exposed brick",
+      "Natural light",
+      "Loading dock",
+      "Kitchenette",
+      "Sound system"
+    ],
     "verified": true,
-    "featured": false
+    "featured": false,
+    "priceRangeLabel": "$5,400 - $7,559",
+    "years": 5,
+    "website": "https://skylineloft.com",
+    "teamSize": 6,
+    "featuresList": [
+      "Exposed brick",
+      "Natural light",
+      "Loading dock",
+      "Kitchenette"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 250",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 150",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 200",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r3",
+        "name": "Nadia Petrova",
+        "initials": "NP",
+        "date": "Jan 2027",
+        "meta": "Booked for a private event",
+        "rating": 5,
+        "bullets": [
+          "Exactly as advertised",
+          "Loved the rooftop access"
+        ]
+      },
+      {
+        "id": "r1",
+        "name": "Sofia Marchetti",
+        "initials": "SM",
+        "date": "Mar 2027",
+        "meta": "Booked for a runway show",
+        "rating": 5,
+        "bullets": [
+          "Stunning natural light",
+          "Staff were incredibly accommodating",
+          "Would book again in a heartbeat"
+        ]
+      }
+    ]
   },
   {
     "id": "ven4",
     "name": "Villa Rosetta",
     "image": "/images/castings/castings-banner.png",
     "cover": "/images/castings/castings-banner.png",
-    "gallery": ["/images/castings/castings-banner.png", "/images/about-us/our-vision-2.jpg", "/images/about-us/our-mission-2.jpg"],
+    "gallery": [
+      "/images/castings/castings-banner.png",
+      "/images/about-us/our-vision-2.jpg",
+      "/images/about-us/our-mission-2.jpg"
+    ],
     "type": "gallery",
     "city": "Milan, IT",
     "location": "Brera District, Milan",
@@ -67,16 +263,79 @@
     "pricePerDay": 9100,
     "rating": 5.0,
     "reviewCount": 51,
-    "amenities": ["Private courtyard", "Gallery walls", "Valet parking", "Catering kitchen", "Historic architecture"],
+    "amenities": [
+      "Private courtyard",
+      "Gallery walls",
+      "Valet parking",
+      "Catering kitchen",
+      "Historic architecture"
+    ],
     "verified": true,
-    "featured": true
+    "featured": true,
+    "priceRangeLabel": "$9,100 - $12,740",
+    "years": 6,
+    "website": "https://villarosetta.com",
+    "teamSize": 7,
+    "featuresList": [
+      "Private courtyard",
+      "Gallery walls",
+      "Valet parking",
+      "Catering kitchen"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 320",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 192",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 256",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r1",
+        "name": "Sofia Marchetti",
+        "initials": "SM",
+        "date": "Mar 2027",
+        "meta": "Booked for a runway show",
+        "rating": 5,
+        "bullets": [
+          "Stunning natural light",
+          "Staff were incredibly accommodating",
+          "Would book again in a heartbeat"
+        ]
+      },
+      {
+        "id": "r2",
+        "name": "Marcus Lin",
+        "initials": "ML",
+        "date": "Feb 2027",
+        "meta": "Booked for a photoshoot",
+        "rating": 4,
+        "bullets": [
+          "Great space for editorial work",
+          "Parking was a bit tight"
+        ]
+      }
+    ]
   },
   {
     "id": "ven5",
     "name": "The Warehouse District",
     "image": "/images/about-us/about-banner.jpg",
     "cover": "/images/about-us/about-banner.jpg",
-    "gallery": ["/images/about-us/about-banner.jpg", "/images/events/events-banner-image.jpg"],
+    "gallery": [
+      "/images/about-us/about-banner.jpg",
+      "/images/events/events-banner-image.jpg"
+    ],
     "type": "warehouse",
     "city": "Los Angeles, US",
     "location": "Arts District, LA",
@@ -85,16 +344,78 @@
     "pricePerDay": 11500,
     "rating": 4.6,
     "reviewCount": 22,
-    "amenities": ["8,000 sq ft", "Rigging points", "Loading bay", "Green rooms", "On-site security"],
+    "amenities": [
+      "8,000 sq ft",
+      "Rigging points",
+      "Loading bay",
+      "Green rooms",
+      "On-site security"
+    ],
     "verified": false,
-    "featured": false
+    "featured": false,
+    "priceRangeLabel": "$11,500 - $16,099",
+    "years": 7,
+    "website": "https://thewarehousedistrict.com",
+    "teamSize": 8,
+    "featuresList": [
+      "8,000 sq ft",
+      "Rigging points",
+      "Loading bay",
+      "Green rooms"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 600",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 360",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 480",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r2",
+        "name": "Marcus Lin",
+        "initials": "ML",
+        "date": "Feb 2027",
+        "meta": "Booked for a photoshoot",
+        "rating": 4,
+        "bullets": [
+          "Great space for editorial work",
+          "Parking was a bit tight"
+        ]
+      },
+      {
+        "id": "r3",
+        "name": "Nadia Petrova",
+        "initials": "NP",
+        "date": "Jan 2027",
+        "meta": "Booked for a private event",
+        "rating": 5,
+        "bullets": [
+          "Exactly as advertised",
+          "Loved the rooftop access"
+        ]
+      }
+    ]
   },
   {
     "id": "ven6",
     "name": "Copenhagen Studio House",
     "image": "/images/about-us/our-vision-2.jpg",
     "cover": "/images/about-us/our-vision-2.jpg",
-    "gallery": ["/images/about-us/our-vision-2.jpg", "/images/about-us/our-mission-2.jpg"],
+    "gallery": [
+      "/images/about-us/our-vision-2.jpg",
+      "/images/about-us/our-mission-2.jpg"
+    ],
     "type": "studio",
     "city": "Copenhagen, DK",
     "location": "Vesterbro, Copenhagen",
@@ -103,8 +424,68 @@
     "pricePerDay": 3800,
     "rating": 4.9,
     "reviewCount": 34,
-    "amenities": ["Daylight studio", "Styling room", "Prop storage", "Bike parking", "Cafe on-site"],
+    "amenities": [
+      "Daylight studio",
+      "Styling room",
+      "Prop storage",
+      "Bike parking",
+      "Cafe on-site"
+    ],
     "verified": true,
-    "featured": false
+    "featured": false,
+    "priceRangeLabel": "$3,800 - $5,320",
+    "years": 8,
+    "website": "https://copenhagenstudiohouse.com",
+    "teamSize": 4,
+    "featuresList": [
+      "Daylight studio",
+      "Styling room",
+      "Prop storage",
+      "Bike parking"
+    ],
+    "capacities": [
+      {
+        "label": "Standing",
+        "value": "up to 90",
+        "icon": "person"
+      },
+      {
+        "label": "Seated Dining",
+        "value": "up to 54",
+        "icon": "dining"
+      },
+      {
+        "label": "Theatre Style",
+        "value": "up to 72",
+        "icon": "person"
+      }
+    ],
+    "reviews": [
+      {
+        "id": "r3",
+        "name": "Nadia Petrova",
+        "initials": "NP",
+        "date": "Jan 2027",
+        "meta": "Booked for a private event",
+        "rating": 5,
+        "bullets": [
+          "Exactly as advertised",
+          "Loved the rooftop access"
+        ]
+      },
+      {
+        "id": "r1",
+        "name": "Sofia Marchetti",
+        "initials": "SM",
+        "date": "Mar 2027",
+        "meta": "Booked for a runway show",
+        "rating": 5,
+        "bullets": [
+          "Stunning natural light",
+          "Staff were incredibly accommodating",
+          "Would book again in a heartbeat"
+        ]
+      }
+    ]
   }
 ]

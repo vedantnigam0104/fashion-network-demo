@@ -14,7 +14,7 @@ const TrendsapioMarquee = () => {
           {marqueeItems.map((number, index) => (
             <div key={index} className="flex min-w-[440px] items-center">
               <span className="text-[clamp(2.625rem,0.702vw+2.493rem,3.125rem)] font-bold leading-[1.2] text-gray-900 [text-shadow:_-1px_1px_0_#E4E6EB,_1px_1px_0_#E4E6EB,_1px_-1px_0_#E4E6EB,_-1px_-1px_0_#E4E6EB] dark:text-gray-100 dark:[text-shadow:_-1px_1px_0_#E4E6EB,_1px_1px_0_#E4E6EB,_1px_-1px_0_#E4E6EB,_-1px_-1px_0_#E4E6EB]">
-                Trendsapio
+                THREADWIRE
               </span>
               <svg
                 width="58"
@@ -46,7 +46,7 @@ const TrendsapioMarquee = () => {
           <div className="row justify-center">
             <div className="col-md-8">
               <h2 className="heading text-[clamp(2.429rem,0.526vw+2.316rem,2.857rem)] font-[var(--heading-font)] font-bold">
-                Expand Your Career Potential with Trendsapio
+                Expand Your Career Potential with THREADWIRE
               </h2>
               <p className="sub-heading mt-5 text-[clamp(1.143rem,0.351vw+1.068rem,1.429rem)] font-light">
                 Discover how easy it is to get connected with collaborators

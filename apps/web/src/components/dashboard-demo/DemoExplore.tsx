@@ -69,7 +69,7 @@ export default function DemoExplore() {
     <div className="mx-auto max-w-6xl px-4 py-8">
       <h1 className="mb-2 text-3xl font-semibold tracking-tight text-neutral-900 md:text-4xl">Explore</h1>
       <p className="mb-6 max-w-2xl text-base text-neutral-500">
-        Discover creators, vendors, and venues across Trendsapio.
+        Discover creators, vendors, and venues across THREADWIRE.
       </p>
 
       <div className="mb-6 flex gap-2">

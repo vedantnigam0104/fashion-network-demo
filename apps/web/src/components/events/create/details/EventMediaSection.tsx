@@ -7,7 +7,7 @@ import { useFormContext } from '@/src/context/event-context';
 import { Label, Separator } from '@shared/ui';
 import { DropzoneImage } from '@shared/ui/DropzoneImage';
 import { ImageIcon, Trash2, Star } from 'lucide-react';
-import { useAddUserMedia } from '@shared/query';
+import { useAddUserMedia } from '@/src/services/mockEventHooks';
 import { MEDIA_DOMAIN } from '../../../../../../../packages/api/src/env';
 
 type MediaItem = {

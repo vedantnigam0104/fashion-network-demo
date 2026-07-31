@@ -221,7 +221,7 @@ export default function PremiumHero() {
                 type="button"
                 onClick={() => setAuthOpen('signup')}
                 className="group inline-flex items-center gap-2 rounded-full bg-[#D4AF37] px-7 py-3.5 text-sm font-semibold text-neutral-900 transition-all hover:scale-[1.02] hover:bg-[#c4a030] active:scale-[0.97]">
-                Join Trendsapio
+                Join THREADWIRE
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </button>
               <button

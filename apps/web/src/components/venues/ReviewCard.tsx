@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Avatar } from '@shared/ui';
+import { Avatar, AvatarFallback } from '@shared/ui';
 
 export type VenueReview = {
   id: string;
@@ -17,7 +17,7 @@ export function ReviewCard({ review }: { review: VenueReview }) {
     <div className="py-4">
       <div className="flex items-start gap-4">
         <Avatar className="flex h-9 w-9 items-center justify-center bg-neutral-200 dark:bg-neutral-900">
-          <div className="text-sm font-semibold">{review.initials}</div>
+          <AvatarFallback className="bg-transparent text-sm font-semibold">{review.initials}</AvatarFallback>
         </Avatar>
         <div className="flex-1">
           <div className="flex items-center justify-between">

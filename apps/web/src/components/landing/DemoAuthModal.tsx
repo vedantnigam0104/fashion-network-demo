@@ -121,7 +121,7 @@ export default function DemoAuthModal({
         </button>
 
         <h2 className="text-xl font-semibold">
-          {mode === 'login' ? 'Log in to Trendsapio' : 'Join Trendsapio'}
+          {mode === 'login' ? 'Log in to THREADWIRE' : 'Join THREADWIRE'}
         </h2>
         <p className="mt-1 text-sm text-muted-foreground">
           {mode === 'login'
@@ -202,7 +202,7 @@ export default function DemoAuthModal({
         <p className="mt-5 text-center text-sm text-muted-foreground">
           {mode === 'login' ? (
             <>
-              New to Trendsapio?{' '}
+              New to THREADWIRE?{' '}
               <button
                 type="button"
                 onClick={() => onSwitchMode('signup')}

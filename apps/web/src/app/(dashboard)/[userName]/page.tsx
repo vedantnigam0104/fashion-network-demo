@@ -10,7 +10,7 @@ export async function generateMetadata({
   params,
 }: PageProps): Promise<Metadata> {
   const { userName } = await params;
-  return { title: `${userName} • Trendsapio` };
+  return { title: `${userName} • THREADWIRE` };
 }
 
 export default async function UserPage({ params }: PageProps) {

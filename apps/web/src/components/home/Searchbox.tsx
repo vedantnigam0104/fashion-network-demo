@@ -50,7 +50,7 @@ export default function SearchBox({
   setOpenSearch,
   onSelectFromSearch,
   onOpenChange,
-  placeholder = 'Search Trendsapio',
+  placeholder = 'Search THREADWIRE',
   isMessengerPath = false,
   containerClassName = '',
   wrapperClassName=''

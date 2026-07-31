@@ -22,7 +22,16 @@ import {
   TagsValue,
 } from '@shared/ui';
 import { NotebookPen, PlusIcon } from 'lucide-react';
-import { PRODUCTION_OPTIONS } from '@/src/components/castings-protected/filters/FiltersBody';
+// Restored locally -- previously imported from the old castings-protected
+// module, which has been replaced as part of the Casting feature rebuild.
+const PRODUCTION_OPTIONS = [
+  { label: 'Runway Show', value: 'RUNWAY_SHOW' },
+  { label: 'Photoshoot', value: 'PHOTOSHOOT' },
+  { label: 'Editorial', value: 'EDITORIAL' },
+  { label: 'Commercial', value: 'COMMERCIAL' },
+  { label: 'Film / Video', value: 'FILM_VIDEO' },
+  { label: 'Other', value: 'OTHER' },
+];
 import { lookUps } from '@shared/ui/constants/look-ups';
 
 export default function TopFields({ userId }: { userId: string }) {

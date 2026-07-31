@@ -88,7 +88,7 @@ const MissionAboutVision = () => {
                 <div className="absolute -bottom-[130px] left-[20px] right-[20px] rounded-[10px] border border-gray-200 bg-white/90 px-[25px] py-[40px] backdrop-blur-[20px] dark:border-0 dark:bg-[#242526] xl:-bottom-[50px]">
                   <h2 className="m-0 mb-5 text-[25px] font-bold">About Us</h2>
                   <p className="m-0 p-0 text-[14px] font-normal leading-[24px]">
-                    Trendsapio is a creative marketplace designed to provide
+                    THREADWIRE is a creative marketplace designed to provide
                     opportunities for aspiring, new, and established artists in
                     the fashion, fitness, film and fine arts industries.
                   </p>

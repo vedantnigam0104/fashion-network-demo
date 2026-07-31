@@ -257,7 +257,7 @@ export default function ProfileShell({ loading, payload }: Props) {
           <CustomCardBody>
             <div className="flex h-40 items-center justify-center">
               <div className="text-2xl font-semibold text-neutral-400 dark:text-neutral-600">
-                Trendsapio
+                THREADWIRE
               </div>
             </div>
           </CustomCardBody>

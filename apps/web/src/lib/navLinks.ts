@@ -8,14 +8,6 @@ export const authenticatedNavLinks = [
     path: '/castings/list',
   },
   {
-    // Matches Angular's real logged-in header exactly: an external link
-    // out to trendsap.io (Angular's separate marketing site), not an
-    // internal route.
-    name: 'Fashion Week',
-    path: 'https://trendsap.io/fashion-week/',
-    external: true,
-  },
-  {
     name: 'Events',
     path: '/events',
   },

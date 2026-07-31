@@ -66,7 +66,7 @@ export default function CreatorProfilePage() {
             <ArrowLeft className="h-4 w-4" /> Back
           </button>
           <Link href="/" className="text-sm font-semibold tracking-tight text-neutral-900">
-            Trendsapio
+            THREADWIRE
           </Link>
         </div>
       </div>
@@ -225,7 +225,7 @@ export default function CreatorProfilePage() {
                 )}
                 <div className="flex flex-wrap items-center gap-4 text-sm text-neutral-500">
                   <span className="flex items-center gap-1">
-                    <Calendar size={14} /> Joined Trendsapio
+                    <Calendar size={14} /> Joined THREADWIRE
                   </span>
                 </div>
               </div>

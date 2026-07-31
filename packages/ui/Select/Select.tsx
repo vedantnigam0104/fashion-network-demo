@@ -1,7 +1,7 @@
 'use client';
 
 import * as SelectPrimitive from '@radix-ui/react-select';
-import { Check } from 'lucide-react';
+import { Check, ChevronDown } from 'lucide-react';
 import * as React from 'react';
 import { cn } from '../lib/utils';
 
@@ -169,7 +169,9 @@ const SelectTrigger = React.forwardRef<
         className={cn(legacyBase, className)}
         {...props}>
         {children}
-        <SelectPrimitive.Icon asChild />
+        <SelectPrimitive.Icon asChild>
+        <ChevronDown className="h-4 w-4 opacity-50" />
+        </SelectPrimitive.Icon>
       </SelectPrimitive.Trigger>
     );
   }
@@ -194,7 +196,9 @@ const SelectTrigger = React.forwardRef<
       )}
       {...props}>
       {children}
-      <SelectPrimitive.Icon asChild />
+      <SelectPrimitive.Icon asChild>
+      <ChevronDown className="h-4 w-4 opacity-50" />
+      </SelectPrimitive.Icon>
     </SelectPrimitive.Trigger>
   );
 });
