@@ -1,4 +1,4 @@
-import { LogOut, MessageSquareWarning, Moon, Settings, Sun, X } from 'lucide-react';
+import { LogOut, MessageSquareWarning, Moon, Settings, Sun, User, X } from 'lucide-react';
 import Image from 'next/image';
 import Link from 'next/link';
 import { useEffect, useState, type FC } from 'react';
@@ -109,6 +109,13 @@ const UserMenu: FC<UserMenuProps> = ({
 
       {/* Menu items */}
       <div className="p-2">
+        <Link
+          href="/profile"
+          onClick={() => onClose()}
+          className="flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left text-[13px] text-[#050505] hover:bg-neutral-100 hover:text-gray-text dark:text-neutral-100 dark:hover:bg-neutral-800">
+          <User size={22} color="#999999" />
+          <p className="font-medium">My Profile</p>
+        </Link>
         <Link
           href="/saved-lists"
           onClick={() => onClose()}

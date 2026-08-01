@@ -11,6 +11,7 @@ import {
   Bookmark,
   Share2,
   Calendar,
+  Award,
   X,
 } from 'lucide-react';
 import {
@@ -18,6 +19,8 @@ import {
   type CreatorProfile,
   type PortfolioItem,
 } from '@/src/services/profileService';
+import RequestCreditModal from '@/src/components/dashboard-demo/RequestCreditModal';
+import { toast } from 'sonner';
 
 function VerifiedBadge() {
   return (
@@ -43,6 +46,7 @@ export default function CreatorProfilePage() {
   const [loading, setLoading] = useState(true);
   const [connected, setConnected] = useState(false);
   const [saved, setSaved] = useState(false);
+  const [requestCreditOpen, setRequestCreditOpen] = useState(false);
   const [tab, setTab] = useState<'portfolio' | 'about'>('portfolio');
   const [lightbox, setLightbox] = useState<PortfolioItem | null>(null);
 
@@ -130,6 +134,12 @@ export default function CreatorProfilePage() {
                   className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-4 py-2.5 text-sm font-medium text-neutral-900 transition-colors hover:border-neutral-900 hover:bg-neutral-50"
                   aria-label="Save profile">
                   <Bookmark size={16} className={saved ? 'fill-[#D4AF37] text-[#D4AF37]' : ''} />
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setRequestCreditOpen(true)}
+                  className="inline-flex items-center gap-2 rounded-full border border-neutral-300 px-4 py-2.5 text-sm font-medium text-neutral-900 transition-colors hover:border-neutral-900 hover:bg-neutral-50">
+                  <Award size={16} /> Request Credit
                 </button>
                 <button
                   type="button"
@@ -260,6 +270,18 @@ export default function CreatorProfilePage() {
             </div>
           </div>
         </div>
+      )}
+
+      {requestCreditOpen && profile && (
+        <RequestCreditModal
+          projectName={profile.portfolio[0]?.title ?? `${profile.name}'s latest project`}
+          personName={profile.name}
+          onClose={() => setRequestCreditOpen(false)}
+          onSubmit={() => {
+            setRequestCreditOpen(false);
+            toast(`Credit request sent to ${profile.name}`);
+          }}
+        />
       )}
     </div>
   );

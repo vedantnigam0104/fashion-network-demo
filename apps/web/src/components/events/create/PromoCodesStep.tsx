@@ -41,7 +41,7 @@ export default function PromoCodesStep() {
         const detailsRes = await saveDetails.mutateAsync(payloadDetails);
 
       if (detailsRes.success && detailsRes.result.eventId) {
-      setField("eventId", detailsRes.result.eventId);
+        setField("eventId", detailsRes.result.eventId);
       }
       } catch (err: any) {
         const serverErrors = err?.response?.data?.errors;

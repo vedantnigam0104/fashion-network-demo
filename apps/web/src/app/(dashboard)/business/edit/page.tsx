@@ -1,5 +1,5 @@
 'use client';
-import DemoPortalEdit from '@/src/components/dashboard-demo/DemoPortalEdit';
+import CreatePortalNew from '@/src/components/portals-new/CreatePortalNew';
 export default function BusinessEditPage() {
-  return <DemoPortalEdit />;
+  return <CreatePortalNew />;
 }

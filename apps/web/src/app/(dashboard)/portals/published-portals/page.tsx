@@ -1,5 +1,5 @@
 'use client';
-import DemoPortalsList from '@/src/components/dashboard-demo/DemoPortalsList';
+import PortalsListNew from '@/src/components/portals-new/PortalsListNew';
 export default function PublishedPortalsPage() {
-  return <DemoPortalsList title="Published Portals" status="PUBLISH" />;
+  return <PortalsListNew title="Published Portals" status="PUBLISH" />;
 }

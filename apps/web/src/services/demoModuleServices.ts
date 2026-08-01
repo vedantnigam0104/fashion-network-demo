@@ -38,27 +38,8 @@ export const exploreService = {
 
 /* -------------------------------- Jobs ----------------------------------- */
 
-export interface JobListing {
-  id: string;
-  title: string;
-  company: string;
-  companyLogo: string;
-  location: string;
-  type: string;
-  remote: boolean;
-  salary: string;
-  posted: string;
-  tags: string[];
-  description: string;
-}
-
-export const jobsMockService = {
-  getJobs: async (): Promise<JobListing[]> => {
-    await delay();
-    const res = await fetch('/assets/json/jobs.json');
-    return res.json();
-  },
-};
+// Jobs now live in jobsNewService.ts (a dedicated, Angular-faithful
+// rebuild matching the real jobs module structure) instead of here.
 
 /* ---------------------------- Notifications ------------------------------ */
 
