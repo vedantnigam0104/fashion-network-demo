@@ -5,7 +5,7 @@ import { useRouter } from 'next/navigation';
 import { Search, X } from 'lucide-react';
 
 import { Button, Input } from '@shared/ui';
-import { useSearchUsers } from '@shared/query';
+import { useSearchUsers } from '@/src/services/mockSearchHooks';
 import { type User } from '../../../../../packages/api';
 import {
   Command,

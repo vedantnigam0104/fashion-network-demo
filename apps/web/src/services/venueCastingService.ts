@@ -22,21 +22,78 @@ export interface Venue {
   website: string;
   teamSize: number;
   featuresList: string[];
-  capacities: { label: string; value: string; icon: string }[];
-  reviews: { id: string; name: string; initials: string; date: string; meta: string; rating: number; bullets: string[] }[];
+  capacities: {
+    label: string;
+    value: string;
+    icon: string;
+  }[];
+  reviews: {
+    id: string;
+    name: string;
+    initials: string;
+    date: string;
+    meta: string;
+    rating: number;
+    bullets: string[];
+  }[];
+}
+
+const LOCAL_STORAGE_KEY = 'published-venues';
+
+export function getPublishedVenues(): Venue[] {
+  if (typeof window === 'undefined') return [];
+
+  try {
+    const data = localStorage.getItem(LOCAL_STORAGE_KEY);
+    return data ? JSON.parse(data) : [];
+  } catch (error) {
+    console.error('Failed to read published venues:', error);
+    return [];
+  }
+}
+
+export function savePublishedVenue(venue: Venue) {
+  if (typeof window === 'undefined') return;
+
+  try {
+    const existing = getPublishedVenues();
+
+    existing.unshift(venue);
+
+    localStorage.setItem(
+      LOCAL_STORAGE_KEY,
+      JSON.stringify(existing),
+    );
+  } catch (error) {
+    console.error('Failed to save venue:', error);
+  }
 }
 
 export const venueService = {
   getVenues: async (): Promise<Venue[]> => {
     await delay();
+
     const res = await fetch('/assets/json/venues-full.json');
-    return res.json();
+
+    const jsonVenues: Venue[] = await res.json();
+
+    const publishedVenues = getPublishedVenues();
+
+    return [...publishedVenues, ...jsonVenues];
   },
+
   getVenueById: async (id: string): Promise<Venue | null> => {
     await delay();
+
     const res = await fetch('/assets/json/venues-full.json');
-    const all: Venue[] = await res.json();
-    return all.find((v) => v.id === id) ?? null;
+
+    const jsonVenues: Venue[] = await res.json();
+
+    const publishedVenues = getPublishedVenues();
+
+    const allVenues = [...publishedVenues, ...jsonVenues];
+
+    return allVenues.find((v) => v.id === id) ?? null;
   },
 };
 

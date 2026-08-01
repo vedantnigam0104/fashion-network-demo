@@ -4,11 +4,22 @@ import { useState } from 'react';
 import { useRouter } from 'next/navigation';
 import { toast } from 'sonner';
 import { Camera, X } from 'lucide-react';
-
+import { savePublishedVenue } from '@/src/services/venueCastingService';
 const VENUE_TYPES = ['Rooftop', 'Studio', 'Loft', 'Gallery', 'Warehouse', 'Banquet Hall'];
 const CAPACITY_TYPES = ['Standing', 'Seated Dining', 'Theatre Style'];
 
 const inputClass = 'w-full rounded-xl border border-neutral-300 px-4 py-2.5 text-sm outline-none transition-shadow focus:border-[#D4AF37] focus:ring-2 focus:ring-[#D4AF37]/20';
+
+const fileToBase64 = (file: File): Promise<string> =>
+  new Promise((resolve, reject) => {
+    const reader = new FileReader();
+
+    reader.onload = () => resolve(reader.result as string);
+
+    reader.onerror = reject;
+
+    reader.readAsDataURL(file);
+  });
 
 export default function CreateVenueNew() {
   const router = useRouter();
@@ -29,24 +40,124 @@ export default function CreateVenueNew() {
   const [capacityBreakdown, setCapacityBreakdown] = useState<Record<string, string>>({});
   const [images, setImages] = useState<{ id: string; url: string }[]>([]);
 
-  const handleUpload = (files: FileList | null) => {
-    if (!files) return;
-    const next = Array.from(files).slice(0, 6 - images.length).map((f) => ({ id: `${Date.now()}-${f.name}`, url: URL.createObjectURL(f) }));
-    setImages((prev) => [...prev, ...next]);
-  };
+  const handleUpload = async (files: FileList | null) => {
+  if (!files) return;
+
+  const selectedFiles = Array.from(files).slice(
+    0,
+    6 - images.length,
+  );
+
+  const uploadedImages = await Promise.all(
+    selectedFiles.map(async (file) => ({
+      id: `${Date.now()}-${file.name}`,
+      url: await fileToBase64(file),
+    })),
+  );
+
+  setImages((prev) => [...prev, ...uploadedImages]);
+};
 
   const handlePublish = async () => {
-    if (!venueName.trim() || !address.trim() || !priceMin || !priceMax) {
-      toast('Please fill in the required fields.');
-      return;
-    }
-    setPublishing(true);
-    await new Promise((r) => setTimeout(r, 700));
-    setPublishing(false);
-    toast('Venue published successfully');
-    router.push('/venues');
-  };
+  if (!venueName.trim() || !address.trim() || !priceMin || !priceMax) {
+    toast('Please fill in the required fields.');
+    return;
+  }
 
+  setPublishing(true);
+
+  await new Promise((r) => setTimeout(r, 700));
+
+  const newVenue = {
+  id: Date.now().toString(),
+
+  // Basic Info
+  name: venueName,
+  type: venueType,
+
+  image:
+    images[0]?.url ||
+    '/assets/images/demo/venues/venue-1.jpg',
+
+  cover:
+    images[0]?.url ||
+    '/assets/images/demo/venues/venue-1.jpg',
+
+  gallery:
+    images.length > 0
+      ? images.map((img) => img.url)
+      : [
+          '/assets/images/demo/venues/venue-1.jpg',
+        ],
+
+  city: address.split(',').pop()?.trim() || '',
+
+  location: address,
+
+  description:
+    aboutVenue || 'No description available.',
+
+  // Pricing
+  pricePerDay: Number(priceMin) || 0,
+
+  priceRangeLabel: `₹${priceMin} - ₹${priceMax}`,
+
+  // Capacity
+  capacity: Number(guestsCapacity) || 0,
+
+  capacities: [
+    {
+      label: 'Standing',
+      value:
+        capacityBreakdown['Standing'] || '0',
+      icon: 'users',
+    },
+    {
+      label: 'Seated Dining',
+      value:
+        capacityBreakdown['Seated Dining'] || '0',
+      icon: 'chair',
+    },
+    {
+      label: 'Theatre Style',
+      value:
+        capacityBreakdown['Theatre Style'] || '0',
+      icon: 'layout',
+    },
+  ],
+
+  // Business
+  years: Number(yearsInBusiness) || 0,
+
+  website,
+
+  teamSize: Number(guestsCapacity) || 0,
+
+  // Ratings
+  rating: 5,
+
+  reviewCount: 0,
+
+  verified: true,
+
+  featured: false,
+
+  // Lists
+  amenities: [],
+
+  featuresList: [],
+
+  reviews: [],
+};
+
+  savePublishedVenue(newVenue);
+
+  setPublishing(false);
+
+  toast('Venue published successfully');
+
+  router.push('/venues');
+};
   return (
     <div className="mx-auto max-w-2xl px-4 py-8">
       <h1 className="mb-6 text-3xl font-semibold tracking-tight text-neutral-900 md:text-4xl">Add Venue Details</h1>
