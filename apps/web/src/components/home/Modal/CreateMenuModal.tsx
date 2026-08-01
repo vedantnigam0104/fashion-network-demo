@@ -23,18 +23,21 @@ export default function CreateMenuModal({
   onSelect,
 }: CreateMenuModalProps) {
   const router = useRouter();
+
   const handleSelect = (opt: CreateMenuOption) => () => {
-    onSelect?.(opt);
     onOpenChange(false);
+    onSelect?.(opt);
     if (opt === 'portfolio') {
       router.push('/portfolio/create_album');
-    }
-    if (opt === 'collab') {
-      router.push('/collabs/collab-dashboard');
     }
     if (opt === 'job') {
       router.push('/jobs/post-a-job');
     }
+    // 'collab' is handled by the parent via onSelect -- this component
+    // gets unmounted the instant onOpenChange(false) runs (its parent
+    // renders it as `{createOpen && <CreateMenuModal .../>}`), so any
+    // modal state or rendering kept inside here would be torn down
+    // before it could ever show.
   };
 
   return (

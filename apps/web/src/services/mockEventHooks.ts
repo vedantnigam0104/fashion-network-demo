@@ -39,28 +39,79 @@ function useMockMutation<TResult = any>(buildResult: (payload: any) => TResult) 
 
   return { mutate, mutateAsync, isPending };
 }
+const EVENT_STORAGE_KEY = 'event-drafts';
+
+function getStoredEvents() {
+  if (typeof window === 'undefined') return {};
+
+  try {
+    return JSON.parse(
+      localStorage.getItem(EVENT_STORAGE_KEY) || '{}',
+    );
+  } catch {
+    return {};
+  }
+}
+
+function saveStoredEvent(eventId: number, data: any) {
+  if (typeof window === 'undefined') return;
+
+  const events = getStoredEvents();
+
+  events[eventId] = {
+    ...(events[eventId] || {}),
+    ...data,
+  };
+
+  localStorage.setItem(
+    EVENT_STORAGE_KEY,
+    JSON.stringify(events),
+  );
+}
+
+function getStoredEvent(eventId: number) {
+  return getStoredEvents()[eventId];
+}
 
 export function useSaveEventInfo() {
-  return useMockMutation((payload) => ({
-    success: true,
-    // Must be a genuine number: EventLoader.tsx does Number(idParam) on
-    // the URL segment this becomes part of, and a non-numeric id (e.g.
-    // "local-event-172...") parses to NaN, which is falsy and was
-    // silently redirecting straight back to a blank /events/create.
-    result: { eventId: payload?.eventId ?? Date.now(), ...payload },
-  }));
+  return useMockMutation((payload) => {
+    const eventId =
+      payload?.eventId ?? Date.now();
+
+    saveStoredEvent(eventId, {
+      eventDetails: payload,
+    });
+
+    return {
+      success: true,
+      result: {
+        eventId,
+        ...payload,
+      },
+    };
+  });
 }
 
 export function useSaveEventDetails() {
-  return useMockMutation((payload) => ({
-    success: true,
-    result: {
-      eventId: payload?.eventId ?? Date.now(),
-      ...payload,
-    },
-  }));
-}
+  return useMockMutation((payload) => {
+    const eventId = payload.eventId;
 
+    saveStoredEvent(eventId, {
+      eventDetails: {
+        ...(getStoredEvent(eventId)?.eventDetails || {}),
+        ...payload,
+      },
+    });
+
+    return {
+      success: true,
+      result: {
+        eventId,
+        ...payload,
+      },
+    };
+  });
+}
 export function useSaveTickets() {
   return useMockMutation((payload) => ({
     success: true,
@@ -86,28 +137,63 @@ export function usePublishEvent() {
  * something real to show, rather than an empty form.
  */
 export function useGetEventById(_id: number) {
+  const stored = getStoredEvent(_id);
+
+  if (stored) {
+    return {
+      data: {
+        success: true,
+        result: stored,
+      },
+      isLoading: false,
+      isError: false,
+      refetch: () => {},
+    };
+  }
+
   const mockResult = {
     eventDetails: {
+
       eventTitle: 'FW26 Runway Show — Paris Fashion Week',
+
       summary: 'A showcase of the FW26 collection during Paris Fashion Week.',
+
       organiser: 'Atelier Lumière',
+
       eventType: 'RUNWAY_SHOW',
+
       eventCategory: 'Fashion',
+
       eventTags: ['Runway', 'Couture'],
+
       venue: 'Grand Palais',
+
       addressLine: '3 Avenue du Général Eisenhower',
+
       location: { city: 'Paris', state: '', country: 'France', zipcode: '75008' },
+
       startDate: new Date().toISOString(),
+
       endDate: new Date(Date.now() + 2 * 24 * 60 * 60 * 1000).toISOString(),
+
       displayStartTime: true,
+
       displayEndTime: true,
+
       timeZone: 'CET',
+
       description: 'Full event description goes here.',
+
       eventStatus: 'DRAFT',
+
     },
+
     eventMedia: { mediaDetails: [] },
+
     eventsTickets: { ticketDetails: [] },
+
     promoCodes: { promoDetails: [] },
+
     eventCollaborators: { collaboratorDetails: [] },
   };
 

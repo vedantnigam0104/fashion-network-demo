@@ -33,6 +33,9 @@ import UserMenu from '@/src/components/home/UserProfileModal';
 import CreateMenuModal from './Modal/CreateMenuModal';
 import InviteOtherModal from './Modal/InviteOtherModal';
 import SearchBox from './Searchbox';
+import { toast } from 'sonner';
+import PostCollabModal from '@/src/components/collaborations/PostCollabModal';
+import { collabMockService } from '@/src/services/eventsCollabsNetworkService';
 import DemoNotificationsPanel, {
   useDemoNotifications,
 } from '../dashboard-demo/DemoNotificationsPanel';
@@ -74,6 +77,7 @@ const AuthenticatedNavbar: FC<AuthenticatedNavbarProps> = ({
 
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const [inviteOpen, setInviteOpen] = useState(false);
+  const [collabModalOpen, setCollabModalOpen] = useState(false);
   const [openSearch, setOpenSearch] = useState(false);
   const [showMobileSearch, setShowMobileSearch] = useState(false);
   const [showNotifications, setShowNotifications] = useState(false);
@@ -289,7 +293,19 @@ const AuthenticatedNavbar: FC<AuthenticatedNavbarProps> = ({
           open={createOpen}
           onOpenChange={setCreateOpen}
           onSelect={(opt: any) => {
-            console.log('selected:', opt);
+            if (opt === 'collab') {
+              setCollabModalOpen(true);
+            }
+          }}
+        />
+      )}
+      {collabModalOpen && (
+        <PostCollabModal
+          onClose={() => setCollabModalOpen(false)}
+          onSubmit={(collab) => {
+            collabMockService.publishCollab(collab);
+            setCollabModalOpen(false);
+            toast('Collaboration posted');
           }}
         />
       )}
