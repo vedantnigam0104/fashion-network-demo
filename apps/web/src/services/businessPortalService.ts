@@ -1,22 +1,38 @@
 const delay = (ms = 250) => new Promise((resolve) => setTimeout(resolve, ms));
 const STORAGE_KEY = 'trendsapio_business_portals';
 
+/**
+ * Extended to match Angular's real create-portal.component.html /
+ * view-portal.component.html field set (Business Portal Type, Business
+ * Info, Business Details, Business Contact Details), replacing the
+ * simpler earlier model.
+ */
 export interface BusinessPortal {
   id: string;
-  name: string;
-  tagline: string;
+  companyName: string;
+  companyTagline: string;
+  companyUrl: string;
   logo: string;
   cover: string;
-  category: string;
-  description: string;
-  location: string;
+  portalType: string;
+  yearFounded: string;
+  companySize: string;
+  industries: string[];
+  skills: string[];
+  companyDesc: string;
   email: string;
-  phone: string;
+  phoneNumber: string;
   website: string;
+  businessAddress: string;
+  country: string;
+  state: string;
+  city: string;
+  zipCode: string;
   status: 'PUBLISH' | 'DRAFT';
   gallery: string[];
   rating: number;
   reviewCount: number;
+  businessOwner: boolean;
 }
 
 async function loadSeed(): Promise<BusinessPortal[]> {
@@ -52,6 +68,10 @@ export const businessPortalService = {
   getPortalById: async (id: string): Promise<BusinessPortal | null> => {
     const all = await businessPortalService.getPortals();
     return all.find((p) => p.id === id) ?? null;
+  },
+  getPortalByUrl: async (companyUrl: string): Promise<BusinessPortal | null> => {
+    const all = await businessPortalService.getPortals();
+    return all.find((p) => p.companyUrl === companyUrl) ?? all[0] ?? null;
   },
   savePortal: async (portal: BusinessPortal): Promise<BusinessPortal> => {
     await delay(300);

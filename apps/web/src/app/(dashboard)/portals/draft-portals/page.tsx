@@ -1,5 +1,5 @@
 'use client';
-import DemoPortalsList from '@/src/components/dashboard-demo/DemoPortalsList';
+import PortalsListNew from '@/src/components/portals-new/PortalsListNew';
 export default function DraftPortalsPage() {
-  return <DemoPortalsList title="Draft Portals" status="DRAFT" />;
+  return <PortalsListNew title="Draft Portals" status="DRAFT" />;
 }

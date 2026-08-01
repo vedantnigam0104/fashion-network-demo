@@ -2,11 +2,11 @@ import type { NextConfig } from 'next';
 import nextI18NextConfig from './next-i18next.config';
 
 const nextConfig: NextConfig = {
-  eslint: {
-  ignoreDuringBuilds: true,
-},
   i18n: nextI18NextConfig.i18n,
   reactStrictMode: true,
+   eslint: {
+    ignoreDuringBuilds: true,
+  },
   swcMinify: true,
   transpilePackages: ['@shared/ui', '@shared/locales', '@shared/query'],
   images: {
@@ -34,6 +34,5 @@ const nextConfig: NextConfig = {
     ];
   },
 };
-
 
 export default nextConfig;

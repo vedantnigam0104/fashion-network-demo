@@ -1,10 +1,5 @@
 'use client';
-import DemoPortalEdit from '@/src/components/dashboard-demo/DemoPortalEdit';
-
-/**
- * Reuses the same consolidated portal form -- this route was another
- * step of the real multi-step creation wizard.
- */
+import CreatePortalNew from '@/src/components/portals-new/CreatePortalNew';
 export default function BusinessDetailsPage() {
-  return <DemoPortalEdit />;
+  return <CreatePortalNew />;
 }
