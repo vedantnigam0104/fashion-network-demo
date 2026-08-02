@@ -1,5 +1,5 @@
 /**
- * Rebuilt as a compact "TW" text monogram -- the original was a small
+ * Rebuilt as a compact "TSP" text monogram -- the original was a small
  * abstract vector mark (not literal readable text), used at narrow
  * widths where the full wordmark doesn't fit. Same currentColor fill
  * as the original, so it still inherits color from context exactly
@@ -22,7 +22,7 @@ const TrendsapioLogo = () => {
         fontWeight="700"
         fontSize="20"
         letterSpacing="-0.5">
-        TW
+        TSP
       </text>
     </svg>
   );

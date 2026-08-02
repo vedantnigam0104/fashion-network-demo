@@ -163,7 +163,7 @@ const AuthenticatedNavbar: FC<AuthenticatedNavbarProps> = ({
         <nav className="flex h-16 items-center gap-3 md:h-[72px] md:gap-5">
           {/* Logo + nav pills */}
           <div className="flex min-w-0 flex-1 shrink items-center gap-2">
-            <Link href="/" className="flex shrink-0 items-center" aria-label="THREADWIRE home">
+            <Link href="/" className="flex shrink-0 items-center" aria-label="TSP-2025 home">
               <span className="block lg:hidden">
                 <TrendsapioFullLogo />
               </span>

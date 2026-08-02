@@ -1,5 +1,5 @@
 /**
- * Rebuilt as a text-based wordmark reading "THREADWIRE" -- see
+ * Rebuilt as a text-based wordmark reading "TSP-2025" -- see
  * TrendsapioFullLogo.tsx for the full explanation (can't redraw
  * hand-drawn vector letterforms via text replacement). Same white
  * fill as the original, so existing wrapper classes (invert/
@@ -21,7 +21,7 @@ const TrendsapioFullDark = () => {
         fontWeight="700"
         fontSize="26"
         letterSpacing="0.5">
-        THREADWIRE
+        TSP-2025
       </text>
     </svg>
   );

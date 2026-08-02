@@ -1,5 +1,5 @@
 /**
- * Rebuilt as a text-based wordmark reading "THREADWIRE" -- the
+ * Rebuilt as a text-based wordmark reading "TSP-2025" -- the
  * original rendered "Trendsapio" as hand-drawn vector letterforms
  * (bezier path coordinates tracing each letter's shape), which can't
  * be find-and-replaced like text; redrawing custom vector art isn't
@@ -24,7 +24,7 @@ const TrendsapioFullLogo = () => {
         fontWeight="700"
         fontSize="26"
         letterSpacing="0.5">
-        THREADWIRE
+        TSP-2025
       </text>
     </svg>
   );
